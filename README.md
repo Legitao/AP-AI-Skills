@@ -1,24 +1,30 @@
 # AP CSP FRQ Mastery
 
-**GitHub** is a website where people share projects. A **repo** (short for *repository*) is a folder for a project’s files. You’re reading the **README**, the guide to this project.
+**What’s GitHub?** A website where people share projects and keep track of changes.
 
-## What does AP CSP FRQ Mastery do?
+**What’s a repo?** It’s short for *repository*. A repo holds a project’s files and the history of changes to them. You’re in one right now.
 
-**AP CSP FRQ Mastery** is an AI skill for AP Computer Science Principles (AP CSP). It helps you practise **free-response questions (FRQs)**, where you explain your code in writing.
+**What’s a README?** A file that explains how to use the project. You found it. First task complete. ✅
 
-An **AI skill** is a set of ready-made instructions your AI app can reuse. You can learn how to explain your Python program in English or get sample answers to an FRQ. You don’t need to write a complicated prompt. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
+## What’s an AI skill?
 
-## 1. Start a chat
+It’s a set of instructions your AI app can reuse. Someone already wrote the complicated prompt for you. (One less homework assignment. 😉)
 
-**Already installed?** Select **AP CSP FRQ Mastery** in your AI app, type **Hi** and press **Send**. If the menu is already open, just choose an option.
+**AP CSP FRQ Mastery** helps you practise **free-response questions (FRQs)** for AP Computer Science Principles. You’ll learn to explain your Python code in English and get sample answers you can choose from.
 
-**First time?** Copy this message into your teacher’s recommended AI app and press **Send**.
+Ever looked at a loop and thought, *“I know what it does. How do I say it in English?”* Choose **Learn to explain my code** when you see the menu.
+
+## 1. Say hi 👋
+
+**Already installed?** Select **AP CSP FRQ Mastery** in your AI app, type **Hi** and press **Send**. If you already see the menu, just pick an option.
+
+**First time?** Open the AI app your teacher recommends. Copy this message into a new chat and press **Send**.
 
 ```text
 Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/AP-AI-Skills and start a practice session.
 ```
 
-You’ll see two choices.
+Look for this menu.
 
 > 👋 **Hi! What would you like to do?**
 >
@@ -28,49 +34,49 @@ You’ll see two choices.
 >
 > Reply **1** or **2**, or send your Python practice program.
 
-Type **Menu** to see the choices again. If there’s no skill selector or you get a regular hello, send **Start AP CSP FRQ Mastery**.
+Forgot what to type? Send **Menu**. If your app just says “Hi” back, or you can’t find a skill selector, send **Start AP CSP FRQ Mastery**.
 
 <details>
-<summary>Didn’t work? Try the text file or ZIP</summary>
+<summary>My app won’t install it. Can I still practise?</summary>
 
-Start a new chat and try one of these.
+Yes. Start a new chat and try either option.
 
-- **Use the text file.** [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Save the page and attach the file, or copy and paste all the text. Then send “Follow these instructions and start a practice session.”
-- **Use the ZIP.** [Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it in your app’s Skills menu. In Claude, turn on code execution first. Some apps and plans don’t have a Skills menu.
+- **Text file** — [Open the instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Attach the saved file or paste all the text. Then send “Follow these instructions and start a practice session.” You can use this option in the current chat without a Skills menu.
+- **ZIP file** — If your app supports custom skills, [download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it through the app’s Skills menu. In [Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), enable code execution and file creation first.
 
 </details>
 
 <details>
-<summary>Already installed? Check for updates</summary>
+<summary>I installed it before. Where are the lessons?</summary>
 
-If the two choices are missing, send **Update skill**. The menu and lessons are available from version 1.2.0.
+The menu and lessons arrived in version **1.2.0**. Try these messages in your skill chat.
 
-If you installed an older copy without a version number, send this **once** in a new chat.
+| Send | What it does |
+| --- | --- |
+| `Skill version` | Shows the version you’re using. |
+| `Update skill` | Checks GitHub for a newer version and tells you the result. |
+
+**Chat only** means the update lasts for this conversation. **Installed** means your app confirmed it saved the update for future chats.
+
+Starting with version 1.0.0, the skill tries to check GitHub once when you first use it in a new chat. The check only requests public files. It never sends your Python code or FRQ to GitHub. If the check fails, you can keep practising with your current copy.
+
+If your copy has no version number, send this once in a new chat.
 
 ```text
 Replace my old AP CSP FRQ Mastery skill with the latest version from https://github.com/Legitao/AP-AI-Skills and tell me which version is active. If you can only use it in this chat, say so.
 ```
 
-If that fails, use the latest text file in a new chat or import the new ZIP above.
-
-Starting with version 1.0.0, AP CSP FRQ Mastery tries to check GitHub once when you first use it in a new chat. This check only requests public files. It never needs your Python program or your question. You can still practise offline.
-
-| Send this message | What it does |
-| --- | --- |
-| `Skill version` | Shows the version this chat is using. |
-| `Update skill` | Checks GitHub again and tells you what changed. |
-
-**Chat only** means the newer version works in this conversation. **Installed** means your app confirmed it saved the update for future chats. If the check fails, you can keep using your current copy.
+Still stuck? Try the text file or ZIP above.
 
 </details>
 
-## 2. Send your full Python practice program
+## 2. Send your Python program 🐍
 
-**Practice only.** Remove names and personal details. Don’t share live exams, private test questions or graded Create projects.
+Attach your full `.py` file or paste the code into the chat. Keep the spaces at the start of each line. Python has strong feelings about those.
 
-Attach your `.py` file or paste your code. Keep the spaces at the start of each line. AP CSP FRQ Mastery picks four code segments for your practice **Personalized Project Reference (PPR)**.
+**Practice only.** Remove names and personal details. Leave out live exams, private test questions and your graded Create project.
 
-To follow along, send this example. It counts scores of 6 or higher.
+**Want to try it now?** Copy this program. A score of 6 or higher passes. Take a guess at what it prints.
 
 ```python
 def count_passes(scores):
@@ -84,77 +90,50 @@ marks = [4, 6, 9]
 print(count_passes(marks))
 ```
 
-### Want to learn how to explain your code?
+The skill looks for four pieces of code to build your practice **Personalized Project Reference (PPR)**. If you chose **1**, your first lesson follows the completed PPR. If you chose **2**, send one FRQ when asked.
 
-If you chose **1**, your first lesson follows your PPR. You can also type **Learn** or ask **Teach me about loops**. Each lesson gives you useful phrases, two sentence patterns and one example from your code.
+## 3. What’s a PPR, and why do I need one?
 
-Type **Next** when you’re ready for another topic. You can send an FRQ at any time.
+College Board requires a PPR for the Create performance task. During the written responses on exam day, **the only code from your project you can see is what you put in your PPR**. You won’t have your full Python file.
+
+Your practice PPR has two sections, **Procedure** and **List**. Each has two parts. Here’s how to check all four in our example.
+
+| Part | What to look for | In our program |
+| --- | --- | --- |
+| **Procedure (i)** | The function you wrote | `def count_passes(scores):` and its body |
+| **Procedure (ii)** | Where your program calls it | `count_passes(marks)` inside `print` |
+| **List (i)** | Where you store the data | `marks = [4, 6, 9]` |
+| **List (ii)** | How you use that same data | The loop checks each score and counts passes. |
+
+**Wait, why are there two names for one list?** The call passes `marks` into the function. Inside the function, `scores` refers to that same list.
+
+> **For the real Create task**, make your own PPR independently and submit it as final by the deadline. Keep comments and course content out of the entire PPR. Under [College Board’s rules](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=8), including either means a **zero on the Create task, including the written responses**.
 
 <details>
-<summary>See the six topics and a sample lesson</summary>
+<summary>How do I know if my function and list qualify?</summary>
 
-| Ask about | You’ll learn to explain |
-| --- | --- |
-| Iteration | What a loop does and when it stops |
-| Selection | What happens when a condition is true or false |
-| Procedures | How a function uses its inputs |
-| Lists | What a list stores and how your code uses it |
-| Abstraction | How lists and functions save you work |
-| Testing and Errors | How to check a result and explain a mistake |
+**Procedure (i)** needs a function you wrote. Python’s built-in `print` doesn’t count. Name the function and use at least one **parameter** that affects what it does. Here, `scores` determines which scores the function checks. Some languages require a return type. Python doesn’t.
 
-**Iteration**
+Look for all three inside the function.
 
-**Useful phrases** · processes one item at a time · adds one to the count · stops when
+- **Sequencing** — Set `count` to 0 before checking scores.
+- **Selection** — Use `if score >= 6` to decide whether to count a score.
+- **Iteration** — Repeat the check for each score with `for score in scores`.
 
-**Sentence patterns**
+Selection and iteration must affect what the program does. A loop that can only ever run once isn’t enough. **Procedure (ii)** must call that same function.
 
-- The loop processes one [item] at a time. It [action] whenever [condition].
-- It stops when [stopping rule].
+**List (i)** shows data going into a list or another collection. An empty list on its own isn’t enough, and neither is a list that can only ever hold one item. **List (ii)** shows how that same data helps the program do its job.
 
-**Your code**
+The list must **manage complexity**. Our loop handles three scores or thirty. Without the list, you might need a separate variable and check for every score.
 
-The loop processes one score at a time. It adds one to the count whenever `score >= 6`. It stops when there are no more scores to check.
-
-Say **Next** for Selection or **Menu** for choices.
+For practice, the skill leaves out comments and docstrings and tells you if it found any. For the official PPR, check your own screen captures against the [four requirements](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6). Keep required credits in your separate program code submission.
 
 </details>
 
-## 3. Check your practice PPR
-
-**Why does the PPR matter?** College Board requires a PPR for the Create performance task. During the written-response section of the exam, **the only code from your project you can see is the code in your final PPR**. You won’t have your full Python file.
-
-**No comments in your PPR.** Remove every `#` note and every `"""description"""` from the code you show. College Board can give you a zero on the written responses if your PPR has comments. AP CSP FRQ Mastery leaves them out of your practice PPR and tells you if it found any.
-
-Your PPR has two sections, **Procedure** and **List**. Check parts **i** and **ii** in each.
-
-### Procedure
-
-**i. Definition** — Find the procedure (Python function) you wrote. In `def count_passes(scores):`, the **parameter** `scores` is an input variable. At least one parameter must affect the result or behaviour of the function.
-
-**ii. Call** — Find where your program runs that function. Here it’s `count_passes(marks)`.
-
-Check that the function uses all three features.
-
-- **Sequencing** — The function sets `count` to zero before checking scores.
-- **Selection** — `if score >= 6` decides whether a score counts.
-- **Iteration** — `for score in scores` repeats the check for each score.
-
-Selection and iteration must change what the function does. A loop that always runs just once doesn’t count.
-
-A built-in function like `print` doesn’t count as a function you wrote. Some languages require you to specify a return type. Python doesn’t.
-
-### List
-
-**i. Storage** — Find where your program stores data in a list or another collection. Here, `marks = [4, 6, 9]` stores three scores. An empty list alone isn’t enough. A list that only ever holds one item isn’t enough either.
-
-**ii. Use** — Find where your program uses that same data. The loop checks each score and counts passes.
-
-**Why two names?** The call `count_passes(marks)` passes `marks` to the parameter `scores`. Both names refer to the same list.
-
-The list must **manage complexity**. Here, one loop handles three scores or thirty. Without the list, you might need a separate variable and check for each score.
-
 <details>
-<summary>See what happens when you send the program by itself</summary>
+<summary>Show me the practice PPR for this program</summary>
+
+If you send the example program by itself, look for this reply.
 
 ## Personalized Project Reference
 
@@ -201,30 +180,65 @@ Send me one FRQ at a time. I’ll give you three templates, each with a complete
 
 Or say **Learn** to practise explaining your code.
 
+Seeing the loop twice? That’s fine. It’s part of the function in Procedure (i) and shows how the list is used in List (ii).
+
 </details>
 
-In the example PPR, the loop appears in both Procedure (i) and List (ii). It’s part of the function and shows how the list is used.
-
-**Wrong function or list?** Say “Use `count_passes` instead.” AP CSP FRQ Mastery remembers your choice in this chat until you change it.
-
 <details>
-<summary>Why did I get a warning instead of a PPR?</summary>
+<summary>My program runs. Why did I get a warning?</summary>
 
-A program can run correctly and still be missing a required part. If you leave out the last line of the example, you’ll see a warning like this.
+Try leaving out the last line. Python still knows what `count_passes` means, but nothing calls it. You might see this.
 
 > **⚠️ Your program does not meet the PPR requirements yet.**
 >
 > **Procedure (ii)** — You defined `count_passes`, but your program never calls it. Add a call and send the updated program.
 
-If you sent a question too, you’ll still get answers when the code it asks about is there.
+Put `print(count_passes(marks))` back and send the program again.
 
-If you sent only part of your code, AP CSP FRQ Mastery may ask for more before deciding.
+If you shared only part of your code, the skill may ask for the missing lines. If it has enough code for your FRQ, it can still answer that question after the warning.
 
 </details>
 
-## 4. Ask one FRQ in the same chat
+**Did the AI pick a different function or list?** Tell it which one to use. Try “Use `count_passes` instead.” It will remember your choice in this chat.
 
-Put your full program aside and keep your practice PPR open. Send one complete question from your teacher. If you’re using the example, copy this question.
+## 4. Learn the words or try an FRQ
+
+### Want help explaining your code?
+
+Send **Learn** or jump straight to a topic with **Teach me about loops**. You’ll get a few useful phrases, two sentence patterns and one example from your code. Type **Next** when you’re ready to move on.
+
+<details>
+<summary>What can I learn? Show me a sample lesson.</summary>
+
+| Ask about | You’ll learn to explain |
+| --- | --- |
+| Iteration | What a loop does and when it stops |
+| Selection | What happens when a condition is true or false |
+| Procedures | How a function uses its inputs |
+| Lists | What a list stores and how your code uses it |
+| Abstraction | How lists and functions save you work |
+| Testing and Errors | How to check a result and explain a mistake |
+
+**Iteration**
+
+**Useful phrases** · processes one item at a time · adds one to the count · stops when
+
+**Sentence patterns**
+
+- The loop processes one [item] at a time. It [action] whenever [condition].
+- It stops when [stopping rule].
+
+**Your code**
+
+The loop processes one score at a time. It adds one to the count whenever `score >= 6`. It stops when there are no more scores to check.
+
+Say **Next** for Selection or **Menu** for choices.
+
+</details>
+
+### Ready to try a question?
+
+Keep your practice PPR open and put the full program aside, just like on exam day. Send one complete practice question in the same chat. For our example, try this one.
 
 ```text
 A passing score is 6 or higher.
@@ -232,17 +246,15 @@ Describe one change that would make the function count incorrectly.
 Explain how it would change the result of the call shown.
 ```
 
-## 5. Choose a template to memorize
+## 5. Pick the answer that clicks 💡
 
-You don’t need to write your own answer, either. (I’ve seen the emotional damage this causes in class. 😱)
+**Did you guess `2`?** Both 6 and 9 pass. The 6 is about to cause trouble.
 
-The **Template** gives you a sentence pattern. The **Answer** shows how to use it. AP CSP FRQ Mastery fills in the parts in brackets for you.
+The skill gives you three complete sample answers by default. You don’t have to write a draft first. (I’ve seen the emotional damage this causes in class. 😱)
 
-The three options depend on your question and your code. You can also say “Try a different approach” or “Show answers only.”
+The **Template** is the sentence pattern you can memorize. The **Answer** fills in the brackets with details from your code. Here’s one way to answer the question.
 
-In this example, only 6 and 9 pass, so the original result is 2. Each option changes just one line.
-
-**Option A — Change first**
+### Option A — Change the test
 
 **Template**
 
@@ -251,6 +263,13 @@ I would replace [old test] with [new test]. This excludes [value], so [effect]. 
 **Answer**
 
 I would replace `score >= 6` with `score > 6`. This excludes 6, so only 9 counts. The function returns 1 instead of 2.
+
+One missing `=`, one missing pass.
+
+<details>
+<summary>Can I break the program two other ways? Show me B and C.</summary>
+
+Start with the original code each time. Each option changes just one line.
 
 **Option B — Result first**
 
@@ -272,43 +291,54 @@ The count should start at [correct value] because [reason]. Replacing [old line]
 
 The count should start at 0 because no scores have been checked yet. Replacing `count = 0` with `count = 1` would add an extra pass, giving 3 instead of 2.
 
-Pick the template that feels easiest to remember. Check the answer against your PPR. You can also ask for a change.
+</details>
+
+Pick the pattern that feels easiest to remember. Check the answer against your PPR. The AI can make mistakes, too. If the question changes, check which parts of the pattern still fit.
+
+Want a shorter version? Try this.
 
 ```text
-Make Option B shorter. Keep the code change, the reason and the result.
+Make Option A shorter. Keep the code change, the reason and the result.
 ```
 
-If the question or code changes, check which template fits. Use your PPR to find the expressions and values you need.
-
 <details>
-<summary>How do I get more or fewer answers?</summary>
+<summary>Can I get fewer answers? More answers? Just the answers?</summary>
 
-Each new chat starts with three answers. Ask for any whole number starting at 1.
+Each new chat starts with three options per FRQ. You can ask for any whole number starting at 1.
 
 | What you want | What to type |
 | --- | --- |
 | One answer this time | Give me just 1 answer for this question. |
-| Five for each question | Give me 5 answers for each question in this chat. |
-| Two more choices | Give me 2 more answers. |
+| Five each time | Give me 5 answers for each question in this chat. |
+| Two extra choices | Give me 2 more answers. |
 | Back to three | Reset the answer count. |
+| Skip the templates | Show answers only. |
+| A fresh idea | Try a different approach. |
 
-For a long list, type `Continue` to get the next batch.
+For a long list, type **Continue** to get the next batch.
 
 </details>
 
-## Find simpler words (optional)
+## Can I say that in fewer words?
 
-The [Phrase Bank](references/phrase-bank.md) shows how to say the same idea more clearly and fix common mistakes. It covers all four FRQ categories. AP CSP FRQ Mastery uses it automatically.
+Yes. Even a loop deserves a short sentence.
 
 | Avoid | Prefer |
 | --- | --- |
 | The body of the loop works on one item at a time. | The loop processes one item at a time. |
 
-You can also ask “Make Option A easier to remember. Keep the Python expressions and the reason.”
+The [Phrase Bank](references/phrase-bank.md) covers all four FRQ categories. The skill uses it automatically. You can also say “Make Option A easier to remember. Keep the Python expressions and the reason.”
 
-## Browse the examples (optional)
+## Want another round?
 
-You can start practising without opening these files. Each link has a Python demo and at least three example answers for each of four questions. Some questions allow two kinds of answer, such as “If it is not possible, explain why.” For those, **Option D** shows the other kind with its own short program. The questions are paraphrased from [College Board’s released papers](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam/past-exam-questions). The templates and answers are original practice examples.
+[Try another practice question](examples.md) or pick a topic from a past paper.
+
+<details>
+<summary>Browse practice examples by year and question</summary>
+
+Each set has a Python demo and at least three sample answers per question. Some questions allow two kinds of answer depending on the code. When you see **Option D**, it uses a different program to show the other possibility.
+
+These questions are based on [College Board’s released papers](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam/past-exam-questions). The demos, templates and answers are original practice examples.
 
 | Release | 1 | 2(a) | 2(b) | 2(c) |
 | --- | --- | --- | --- | --- |
@@ -318,4 +348,4 @@ You can start practising without opening these files. Each link has a Python dem
 | [2025 Set 2](references/2025-set-2.md) | Unexpected or invalid input | Make the first condition false | Introduce an error in List (ii) | Maintaining a procedure |
 | [2026](references/2026.md) | Documentation for another programmer | Why the first loop stops | An accepted call that exposes a fault | Manage complexity without the list |
 
-[Try another practice question](examples.md)
+</details>
