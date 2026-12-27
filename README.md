@@ -25,6 +25,28 @@ Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/
 - **Use the text file.** [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Save the page and attach the file, or copy and paste all the text. Then send “Follow these instructions and start a practice session.”
 - **Use the ZIP.** [Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it in your app’s Skills menu. In Claude, turn on code execution first. Some apps and plans don’t have a Skills menu.
 
+<details>
+<summary>Already installed? Check for updates</summary>
+
+If you installed an older copy without a version number, send this **once** in a new chat.
+
+```text
+Replace my old AP CSP FRQ Mastery skill with the latest version from https://github.com/Legitao/AP-AI-Skills and tell me which version is active. If you can only use it in this chat, say so.
+```
+
+If that fails, use the latest text file in a new chat or import the new ZIP above.
+
+Starting with version 1.0.0, AP CSP FRQ Mastery tries to check GitHub once when you first use it in a new chat. This check only requests public files. It never needs your Python program or your question. You can still practise offline.
+
+| Send this message | What it does |
+| --- | --- |
+| `Skill version` | Shows the version this chat is using. |
+| `Update skill` | Checks GitHub again and tells you what changed. |
+
+**Chat only** means the newer version works in this conversation. **Installed** means your app confirmed it saved the update for future chats. If the check fails, you can keep using your current copy.
+
+</details>
+
 ## 2. Send your full Python practice program
 
 **Practice only.** Remove names and personal details. Don’t share live exams, private test questions or graded Create projects.
