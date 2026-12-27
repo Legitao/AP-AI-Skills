@@ -18,13 +18,6 @@ Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/
 
 **App asking for a skill file?** [Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it in your app’s Skills menu.
 
-<details>
-<summary>What are GitHub, a repo and a README?</summary>
-
-**GitHub** is a website for sharing projects and tracking changes. A **repository** (or **repo**) is like a project folder with a history of changes. You’re in the public repo `AP-AI-Skills`. This page is its **README**, a guide to using the project.
-
-</details>
-
 ## 2. Send your full Python practice program
 
 Attach your `.py` file or paste the code into the chat. Keep the spaces at the start of each line. **Send the program by itself.** You can ask your question later.
@@ -177,3 +170,10 @@ For a long list, type `Continue` to get the next batch.
 </details>
 
 [Try another practice question](examples.md)
+
+<details>
+<summary>What are GitHub, a repo and a README?</summary>
+
+**GitHub** is a website for sharing projects and tracking changes. A **repository** (or **repo**) is like a project folder with a history of changes. You’re in the public repo `AP-AI-Skills`. This page is its **README**, a guide to using the project.
+
+</details>
