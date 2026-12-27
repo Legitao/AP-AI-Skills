@@ -109,8 +109,7 @@ Your practice PPR has two sections, **Procedure** and **List**. Each has two par
 
 > **For the real Create task**, make your own PPR independently and submit it as final by the deadline. Keep comments and course content out of the entire PPR. Under [College Board’s rules](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=8), including either means a **zero on the Create task, including the written responses**.
 
-<details>
-<summary>How do I know if my function and list qualify?</summary>
+### How do I know if my function and list qualify?
 
 **Procedure (i)** needs a function you wrote. Python’s built-in `print` doesn’t count. Name the function and use at least one **parameter** that affects what it does. Here, `scores` determines which scores the function checks. Some languages require a return type. Python doesn’t.
 
@@ -128,12 +127,9 @@ The list must **manage complexity**. Our loop handles three scores or thirty. Wi
 
 For practice, the skill leaves out comments and docstrings and tells you if it found any. For the official PPR, check your own screen captures against the [four requirements](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6). Keep required credits in your separate program code submission.
 
-</details>
-
-<details>
-<summary>Show me the practice PPR for this program</summary>
-
 If you send the example program by itself, look for this reply.
+
+---
 
 ## Personalized Project Reference
 
@@ -180,9 +176,9 @@ Send me one FRQ at a time. I’ll give you three templates, each with a complete
 
 Or say **Learn** to practise explaining your code.
 
-Seeing the loop twice? That’s fine. It’s part of the function in Procedure (i) and shows how the list is used in List (ii).
+---
 
-</details>
+**Seeing the loop twice?** That’s fine. It’s part of the function in Procedure (i) and shows how the list is used in List (ii).
 
 <details>
 <summary>My program runs. Why did I get a warning?</summary>
@@ -207,9 +203,6 @@ If you shared only part of your code, the skill may ask for the missing lines. I
 
 Send **Learn** or jump straight to a topic with **Teach me about loops**. You’ll get a few useful phrases, two sentence patterns and one example from your code. Type **Next** when you’re ready to move on.
 
-<details>
-<summary>What can I learn? Show me a sample lesson.</summary>
-
 | Ask about | You’ll learn to explain |
 | --- | --- |
 | Iteration | What a loop does and when it stops |
@@ -219,7 +212,7 @@ Send **Learn** or jump straight to a topic with **Teach me about loops**. You’
 | Abstraction | How lists and functions save you work |
 | Testing and Errors | How to check a result and explain a mistake |
 
-**Iteration**
+### Sample lesson — Iteration
 
 **Useful phrases** · processes one item at a time · adds one to the count · stops when
 
@@ -233,8 +226,6 @@ Send **Learn** or jump straight to a topic with **Teach me about loops**. You’
 The loop processes one score at a time. It adds one to the count whenever `score >= 6`. It stops when there are no more scores to check.
 
 Say **Next** for Selection or **Menu** for choices.
-
-</details>
 
 ### Ready to try a question?
 
@@ -252,7 +243,7 @@ Explain how it would change the result of the call shown.
 
 The skill gives you three complete sample answers by default. You don’t have to write a draft first. (I’ve seen the emotional damage this causes in class. 😱)
 
-The **Template** is the sentence pattern you can memorize. The **Answer** fills in the brackets with details from your code. Here’s one way to answer the question.
+The **Template** is the sentence pattern you can memorize. The **Answer** fills in the brackets with details from your code. Here are three ways to answer the same question. Each one changes just one line of the original program.
 
 ### Option A — Change the test
 
@@ -266,12 +257,7 @@ I would replace `score >= 6` with `score > 6`. This excludes 6, so only 9 counts
 
 One missing `=`, one missing pass.
 
-<details>
-<summary>Can I break the program two other ways? Show me B and C.</summary>
-
-Start with the original code each time. Each option changes just one line.
-
-**Option B — Result first**
+### Option B — Result first
 
 **Template**
 
@@ -281,7 +267,7 @@ The function would return [wrong result] instead of [correct result] if I change
 
 The function would return 4 instead of 2 if I changed `count += 1` to `count += 2`. Each passing score would add 2, so 6 and 9 would add 4 in total.
 
-**Option C — Cause first**
+### Option C — Cause first
 
 **Template**
 
@@ -291,7 +277,7 @@ The count should start at [correct value] because [reason]. Replacing [old line]
 
 The count should start at 0 because no scores have been checked yet. Replacing `count = 0` with `count = 1` would add an extra pass, giving 3 instead of 2.
 
-</details>
+### Which one would you choose?
 
 Pick the pattern that feels easiest to remember. Check the answer against your PPR. The AI can make mistakes, too. If the question changes, check which parts of the pattern still fit.
 
@@ -301,8 +287,7 @@ Want a shorter version? Try this.
 Make Option A shorter. Keep the code change, the reason and the result.
 ```
 
-<details>
-<summary>Can I get fewer answers? More answers? Just the answers?</summary>
+### Want a different number of answers?
 
 Each new chat starts with three options per FRQ. You can ask for any whole number starting at 1.
 
@@ -316,8 +301,6 @@ Each new chat starts with three options per FRQ. You can ask for any whole numbe
 | A fresh idea | Try a different approach. |
 
 For a long list, type **Continue** to get the next batch.
-
-</details>
 
 ## Can I say that in fewer words?
 
