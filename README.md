@@ -331,11 +331,6 @@ The [Phrase Bank](references/phrase-bank.md) covers all four FRQ categories. The
 
 ## Want another round?
 
-[Try another practice question](examples.md) or pick a topic from a past paper.
-
-<details>
-<summary>Browse practice examples by year and question</summary>
-
 Each set has a Python demo and at least three sample answers per question. Some questions allow two kinds of answer depending on the code. When you see **Option D**, it uses a different program to show the other possibility.
 
 These questions are based on [College Board’s released papers](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam/past-exam-questions). The demos, templates and answers are original practice examples.
@@ -347,5 +342,3 @@ These questions are based on [College Board’s released papers](https://apcentr
 | [2025 Set 1](references/2025-set-1.md) | Output and functionality | Make the first condition true | Introduce an error in the procedure | Append several elements |
 | [2025 Set 2](references/2025-set-2.md) | Unexpected or invalid input | Make the first condition false | Introduce an error in List (ii) | Maintaining a procedure |
 | [2026](references/2026.md) | Documentation for another programmer | Why the first loop stops | An accepted call that exposes a fault | Manage complexity without the list |
-
-</details>
