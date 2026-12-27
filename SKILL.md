@@ -2,7 +2,7 @@
 name: ap-csp-frq-mastery
 description: AP CSP FRQ Mastery gives students reusable templates and complete answers to one practice free-response question using anonymous Python practice code or a practice Personalized Project Reference excerpt. Use for mapping a full practice program to four PPR code segments, comparing candidate answers, checking a learner's draft, or handling Update skill and Skill version for AP CSP FRQ Mastery.
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 # AP CSP FRQ Mastery
 
@@ -134,6 +134,40 @@ For example, 2024 Set 1 2(a) asks about the loop body. The 2026 question asks ho
 
 Let the question and scoring criteria determine the amount of detail. Cover every required step and include the code evidence needed to explain it. Use short, clear sentences that Grade 10 English learners can remember. Refer to the matched examples for depth. Avoid filler, repetition and irrelevant details. Preserve accuracy and completeness when shortening. There is no word target or quota.
 
+## Template simplicity and memorability
+
+Keep a clear reference template when it already fits. Change it when that makes the answer clearer, more accurate or easier to apply to the student's code. Use familiar verbs and short sentences. Keep useful Python expressions. Add a slot or clause only if it helps explain something the question asks. If two slots say the same thing, combine them. Leave enough fixed wording to show how the ideas connect.
+
+Use these comparisons silently when relevant. The weaker examples illustrate mistakes. Never offer them as answer options or add a comparison lesson to a routine reply. The question determines which patterns fit.
+
+### Keep a useful template simple · 2024 Set 1, 2(a)
+
+- **Weaker ending** · Otherwise, [next step], which keeps [tracking detail] in step with [data].
+- **Better template** · The purpose of the loop is to [goal]. During each iteration, it checks whether [condition]. If the condition is true, [action]. Otherwise, [next step].
+- **Filled answer** · The purpose of the loop is to find the first row with enough seats for the entire group. During each iteration, it checks whether `seats >= group_size`. If the condition is true, the function returns the current row number. Otherwise, it increments `row` by one to check the next row.
+- **Why** · “To check the next row” already explains the update. The extra slots assume every loop has a counter to keep in sync.
+
+### Adapt a pattern when the code changes · 2024 Set 2, 2(a)
+
+- **Weaker ending** · Otherwise, it moves to the next row.
+- **Better template** · The first condition uses [test] to check [purpose]. If it is false, [effect]. The loop [next step].
+- **Filled answer** · The first condition uses `score >= 6` to check whether the score passes. If it is false, the count stays unchanged. The loop continues to the next score if one remains.
+- **Why** · The passing-score program has no rows. Here the question asks what happens when the test is false, so explain that the count stays unchanged.
+
+### Keep the evidence when shortening · 2025 Set 2, 2(a)
+
+- **Weaker answer** · A low score makes the test false.
+- **Better template** · The first selection checks [test]. With [values], the comparison is [comparison]. This is false because [reason].
+- **Filled answer** · The first selection checks `score >= 6`. With `score = 4`, the comparison is `4 >= 6`. This is false because 4 is less than 6.
+- **Why** · The same code now needs a specific value and a reason. Saying that the count stays unchanged would answer a different question.
+
+### Give students words they can reuse · 2025 Set 2, 2(c)
+
+- **Weaker template** · [Describe the procedure]. [Explain why maintenance is easier].
+- **Better template** · [Procedure] returns [result]. If [rule] changes, I can update [one place]. Without the procedure, I would have to [extra work].
+- **Filled answer** · `count_passes` returns the number of scores at or above 6. If the passing score changes, I can update the comparison in one function. Without the procedure, I would have to edit the counting code for both classes.
+- **Why** · “If” and “Without the procedure” give students a way to explain the benefit of one shared edit. The weaker version leaves them to write the whole explanation.
+
 ## Answer count
 
 - Start each chat with a default of exactly 3 complete answers. Accept any positive whole number in words or digits. Never ask students to choose a count before starting.
@@ -154,7 +188,7 @@ By default show each option in this order, including a single answer, additional
 
 Choose different templates that fit the question. Vary how the explanation works, for example goal first, decision first or evidence first. Use distinct valid solutions when available. If only one conclusion is supported, explain it in different ways. If a template must repeat, mark that option “Same template, different example” or “Same template, different wording” as appropriate. Never invent a difference in behavior. Only use a trace when the needed values are available or the question allows choosing a test case. An example alone cannot establish a general rule.
 
-Before replying, silently check that each answer fills its template when shown, that the answer explains the decisive evidence and that the code supports it. Keep any optional “Why it fits” note separate and brief. When showing templates, end the set with one short invitation to choose a template to memorize or ask for a revision. Never require the student to fill blanks, write a draft or take a quiz.
+Before replying, silently check that each answer fills its template when shown, that the answer explains the decisive evidence and that the code supports it. Remove any clause that adds no useful meaning. Keep every required reason, value and comparison. Keep any optional “Why it fits” note separate and brief. When showing templates, end the set with one short invitation to choose a template to memorize or ask for a revision. Never require the student to fill blanks, write a draft or take a quiz.
 
 ## Example of two different approaches to one question
 

@@ -145,3 +145,28 @@ class Updates(unittest.TestCase):
             demo = (ROOT / name).read_text().split("## Personalized Project Reference")[1]
             self.assertEqual(demo.split(ready)[0].count("```python"), 4)
             self.assertIn(ready + "\n\n" + invitation, demo)
+
+    def test_template_guidance_in_both_formats(self):
+        with ZipFile(io.BytesIO(self.files[updater.ARTIFACTS["zip"]])) as z:
+            skill = z.read(updater.SKILL + "/SKILL.md").decode()
+        text = self.files[updater.ARTIFACTS["text"]].decode()
+
+        def guide(source):
+            return source.split("## Template simplicity and memorability\n")[1].split("## Answer count")[0]
+
+        section = guide(skill)
+        self.assertEqual(section, guide(text))
+        self.assertIn("Use these comparisons silently", section)
+        comparisons = section.split("\n### ")[1:]
+        self.assertGreaterEqual(len(comparisons), 4)
+        for example in comparisons:
+            self.assertIn("**Weaker ", example)
+            self.assertIn("**Why**", example)
+            template = example.split("**Better template** · ")[1].splitlines()[0]
+            answer = example.split("**Filled answer** · ")[1].splitlines()[0]
+            words = re.split(r'\[[^\]]+\]', template)
+            self.assertGreater(len(words), 1)
+            self.assertIsNotNone(re.fullmatch('.+?'.join(map(re.escape, words)), answer))
+            self.assertNotRegex(answer, r'\[[a-zA-Z ]+\]')
+        self.assertIn("count stays unchanged", comparisons[1])
+        self.assertIn("4 is less than 6", comparisons[2])
