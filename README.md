@@ -1,5 +1,7 @@
 # AP CSP FRQ Mastery
 
+**GitHub** is a website where people share projects. A **repo** (short for *repository*) is a folder for a project’s files. You’re reading the **README**, a guide to using this project.
+
 Practise **free-response questions (FRQs)** for AP Computer Science Principles (AP CSP). Send your Python practice program, then ask one question at a time. You’ll get **three complete answers** to choose from.
 
 An **AI skill** is a set of instructions your AI app can reuse. Think of it as a carefully written prompt you don’t have to write yourself. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
@@ -170,10 +172,3 @@ For a long list, type `Continue` to get the next batch.
 </details>
 
 [Try another practice question](examples.md)
-
-<details>
-<summary>What are GitHub, a repo and a README?</summary>
-
-**GitHub** is a website for sharing projects and tracking changes. A **repository** (or **repo**) is like a project folder with a history of changes. You’re in the public repo `AP-AI-Skills`. This page is its **README**, a guide to using the project.
-
-</details>
