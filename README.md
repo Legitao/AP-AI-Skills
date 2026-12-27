@@ -12,14 +12,31 @@ An **AI skill** is a set of ready-made instructions your AI app can reuse. Think
 
 ## 1. Start a chat
 
-Open the AI app your teacher recommends. Copy this message into a new chat and press **Send**.
+Open the AI app your teacher recommends. Then choose one way to start.
+
+**Easiest way**
+
+1. [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt) and save the page as a file.
+2. Attach the file to a new chat. If your app can’t take files, copy and paste all the text.
+3. Send this message.
+
+```text
+Follow the instructions in this file and start a practice session.
+```
+
+**If your app has a Skills menu**
+
+[Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it there. In Claude, turn on code execution first. Some apps and plans don’t support skills. Use the easiest way instead.
+
+**If your app can install skills from a link**
+
+Send this message.
 
 ```text
 Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/AP-AI-Skills and start a practice session.
 ```
 
-- **Can’t install it?** [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Copy all the text into a new chat and send it. Continue there.
-- **Asked for a skill file?** [Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it in your app’s Skills menu.
+**Check that it works.** Send the example program in Step 2. You should see four code segments and no explanation. If you see something else, start a new chat and use the easiest way.
 
 ## 2. Send your full Python practice program
 
@@ -45,6 +62,8 @@ print(count_passes(marks))
 
 **Why does the PPR matter?** College Board requires a PPR for the Create performance task. During the written-response section of the exam, **the only code from your project you can see is the code in your final PPR**. You won’t have your full Python file.
 
+**No comments in your PPR.** Remove every `#` note and every `"""description"""` from the code you show. College Board can give you a zero on the written responses if your PPR has comments. AP CSP FRQ Mastery leaves them out of your practice PPR and tells you if it found any.
+
 Your PPR has two sections, **Procedure** and **List**. Check parts **i** and **ii** in each.
 
 ### Procedure
@@ -59,11 +78,13 @@ Check that the function uses all three features.
 - **Selection** — `if score >= 6` decides whether a score counts.
 - **Iteration** — `for score in scores` repeats the check for each score.
 
+Selection and iteration must change what the function does. A loop that always runs just once doesn’t count.
+
 A built-in function like `print` doesn’t count as a function you wrote. Some languages require you to specify a return type. Python doesn’t.
 
 ### List
 
-**i. Storage** — Find where your program stores data in a list or another collection. Here, `marks = [4, 6, 9]` stores three scores. An empty list alone isn’t enough.
+**i. Storage** — Find where your program stores data in a list or another collection. Here, `marks = [4, 6, 9]` stores three scores. An empty list alone isn’t enough. A list that only ever holds one item isn’t enough either.
 
 **ii. Use** — Find where your program uses that same data. The loop checks each score and counts passes.
 
@@ -125,6 +146,8 @@ A program can run correctly and still be missing a required part. If you leave o
 > **⚠️ Your program does not meet the PPR requirements yet.**
 >
 > **Procedure (ii)** — You defined `count_passes`, but your program never calls it. Add a call and send the updated program.
+
+If you sent a question too, you’ll still get answers when the code it asks about is there.
 
 If you sent only part of your code, AP CSP FRQ Mastery may ask for more before deciding.
 
@@ -206,7 +229,7 @@ For a long list, type `Continue` to get the next batch.
 
 ## Browse the examples (optional)
 
-You can start practising without opening these files. Each link has a Python demo and three example answers for each of four questions. The questions are paraphrased from [College Board’s released papers](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam/past-exam-questions). The templates and answers are original practice examples.
+You can start practising without opening these files. Each link has a Python demo and at least three example answers for each of four questions. Some questions allow two kinds of answer, such as “If it is not possible, explain why.” For those, **Option D** shows the other kind with its own short program. The questions are paraphrased from [College Board’s released papers](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam/past-exam-questions). The templates and answers are original practice examples.
 
 | Release | 1 | 2(a) | 2(b) | 2(c) |
 | --- | --- | --- | --- | --- |
