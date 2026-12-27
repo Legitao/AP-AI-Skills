@@ -12,31 +12,18 @@ An **AI skill** is a set of ready-made instructions your AI app can reuse. Think
 
 ## 1. Start a chat
 
-Open the AI app your teacher recommends. Then choose one way to start.
-
-**Easiest way**
-
-1. [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt) and save the page as a file.
-2. Attach the file to a new chat. If your app can’t take files, copy and paste all the text.
-3. Send this message.
-
-```text
-Follow the instructions in this file and start a practice session.
-```
-
-**If your app has a Skills menu**
-
-[Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it there. In Claude, turn on code execution first. Some apps and plans don’t support skills. Use the easiest way instead.
-
-**If your app can install skills from a link**
-
-Send this message.
+Open the AI app your teacher recommends. Copy this message into a new chat and press **Send**.
 
 ```text
 Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/AP-AI-Skills and start a practice session.
 ```
 
-**Check that it works.** Send the example program in Step 2. You should see four code segments and no explanation. If you see something else, start a new chat and use the easiest way.
+**Check that it works.** Send the example program in Step 2. You should see four code segments and no explanation.
+
+**Didn’t work?** Start a new chat and try one of these.
+
+- **Use the text file.** [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Save the page and attach the file, or copy and paste all the text. Then send “Follow these instructions and start a practice session.”
+- **Use the ZIP.** [Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it in your app’s Skills menu. In Claude, turn on code execution first. Some apps and plans don’t have a Skills menu.
 
 ## 2. Send your full Python practice program
 
