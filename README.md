@@ -4,9 +4,20 @@
 
 ## What’s a PPR, and why do I need one?
 
-Your **Personalized Project Reference (PPR)** is a short guide to your own program. It shows four pieces of code. Two show a function you wrote and where you call it. The other two show where you store data in a list and how you use that list.
+College Board requires you to submit a **Personalized Project Reference (PPR)** as part of the AP CSP Create performance task.
 
-Some FRQs ask about a specific part of your PPR. For example, if a question asks about the first loop in your Procedure section, that loop might be halfway down your Python file. Your PPR helps you find the right loop so you can explain what it does.
+**During the written-response section of the exam, the only code from your project you can see is the code in your final PPR.** You won’t have access to your full program.
+
+Your PPR must include **four code excerpts in two sections**.
+
+| Section | (i) | (ii) |
+| --- | --- | --- |
+| **Procedure** | The function you wrote | Where you call that same function |
+| **List** | Where you store data in a list | Where you use that same list to help your program do its job |
+
+That’s why you should practise answering FRQs with only those four excerpts in front of you. Try putting your full program aside once you’ve checked your practice PPR.
+
+[College Board’s submission and exam-day instructions](https://apstudents.collegeboard.org/digital-portfolios/submit-ap-csp-work)
 
 ## How do I get started?
 
@@ -67,7 +78,7 @@ Your PPR has **two sections, Procedure and List**. Each section shows two pieces
 | **List (i) — Storage** | Where your program puts data into a list. |
 | **List (ii) — Use** | Where your program uses that same list to do something useful. |
 
-Each part has the same four fields, **Status**, **Source**, **Code** and **Why**. Source tells you where to look in your file. Why explains how the code fits.
+For practice, AP CSP FRQ Mastery adds **Status**, **Source** and **Why** around each **Code** excerpt. These notes help you check your choices. Leave them out of your official PPR, which must contain only code screenshots without comments.
 
 - **Found** means the matching code is shown below.
 - **Missing** means the code wasn’t there.
@@ -195,7 +206,7 @@ A new chat starts with three answers. If you ask for a long list, type `Continue
 
 ## Practice and assessment
 
-This four-field layout is a study aid for classroom practice. You must create your official PPR independently. [College Board student directions, pages 6–7](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6)
+You must create your official PPR independently. [College Board student directions, pages 6–7](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6)
 
 [Try more practice questions](examples.md) · [Download the ZIP if your app asks for a skill file](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip)
 
