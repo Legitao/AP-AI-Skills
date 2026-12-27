@@ -82,7 +82,20 @@ A new chat starts with three answers. If you ask for a long list, type `Continue
 
 ## 4. Use your own practice code
 
-Send the relevant Python code and **one complete practice question** from your teacher. Keep the spaces at the start of each line. If the question asks about a function call, include the line that calls it. If it asks about the first loop, include the start of that section.
+Paste or attach your **full Python practice program**. You can send it on its own or include one complete practice question. Keep the indentation so the AI can see which lines belong together.
+
+The AI will suggest a **practice Personalized Project Reference (PPR)**. Think of it as four bookmarks in your code.
+
+| Bookmark | What it shows |
+| --- | --- |
+| Procedure (i) | The function you defined and how it works |
+| Procedure (ii) | Where your program calls that function |
+| List (i) | Where your program stores data in a list |
+| List (ii) | Where it uses that same list to do something useful |
+
+Check the suggested lines. If you want a different function, just say “Use `count_passes` instead.” Ask your next question in the same chat. If part of the code is missing, the AI will flag it.
+
+Use this to practise with classroom examples. You must create your official PPR independently. [College Board student directions, pages 6–7](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6)
 
 [Try more practice questions](examples.md) · [Download the ZIP if your app asks for a skill file](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip)
 
