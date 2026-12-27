@@ -102,6 +102,8 @@ results = [14, 11, 12, 10]
 
 Send me one FRQ at a time. I’ll give you three templates, each with a complete answer based on your code.
 
+Or say **Learn** to practise explaining your code.
+
 </details>
 
 <details>

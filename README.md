@@ -6,27 +6,44 @@
 
 **AP CSP FRQ Mastery** is an AI skill for AP Computer Science Principles (AP CSP). It helps you practise **free-response questions (FRQs)**, where you explain your code in writing.
 
-Send your Python program. AP CSP FRQ Mastery automatically picks four code segments for a practice **Personalized Project Reference (PPR)**. Then ask one FRQ at a time. You’ll get **three options** by default. Each one shows a **Template** you can memorize and an **Answer** that fills it in with your code.
-
-An **AI skill** is a set of ready-made instructions your AI app can reuse. Think of it as a carefully written prompt you don’t have to write yourself. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
+An **AI skill** is a set of ready-made instructions your AI app can reuse. You can learn how to explain your Python program in English or get sample answers to an FRQ. You don’t need to write a complicated prompt. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
 
 ## 1. Start a chat
 
-Open the AI app your teacher recommends. Copy this message into a new chat and press **Send**.
+**Already installed?** Select **AP CSP FRQ Mastery** in your AI app, type **Hi** and press **Send**. If the menu is already open, just choose an option.
+
+**First time?** Copy this message into your teacher’s recommended AI app and press **Send**.
 
 ```text
 Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/AP-AI-Skills and start a practice session.
 ```
 
-**Check that it works.** Send the example program in Step 2. You should see four code segments followed by a message asking you to send an FRQ.
+You’ll see two choices.
 
-**Didn’t work?** Start a new chat and try one of these.
+> 👋 **Hi! What would you like to do?**
+>
+> **1. Learn to explain my code** — Learn useful English phrases, one topic at a time.
+>
+> **2. Practise an FRQ** — Get three sample answers based on your code.
+>
+> Reply **1** or **2**, or send your Python practice program.
+
+Type **Menu** to see the choices again. If there’s no skill selector or you get a regular hello, send **Start AP CSP FRQ Mastery**.
+
+<details>
+<summary>Didn’t work? Try the text file or ZIP</summary>
+
+Start a new chat and try one of these.
 
 - **Use the text file.** [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Save the page and attach the file, or copy and paste all the text. Then send “Follow these instructions and start a practice session.”
 - **Use the ZIP.** [Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it in your app’s Skills menu. In Claude, turn on code execution first. Some apps and plans don’t have a Skills menu.
 
+</details>
+
 <details>
 <summary>Already installed? Check for updates</summary>
+
+If the two choices are missing, send **Update skill**. The menu and lessons are available from version 1.2.0.
 
 If you installed an older copy without a version number, send this **once** in a new chat.
 
@@ -51,7 +68,7 @@ Starting with version 1.0.0, AP CSP FRQ Mastery tries to check GitHub once when 
 
 **Practice only.** Remove names and personal details. Don’t share live exams, private test questions or graded Create projects.
 
-Attach your `.py` file or paste your code. Keep the spaces at the start of each line. **Send the program first, without a question.**
+Attach your `.py` file or paste your code. Keep the spaces at the start of each line. AP CSP FRQ Mastery picks four code segments for your practice **Personalized Project Reference (PPR)**.
 
 To follow along, send this example. It counts scores of 6 or higher.
 
@@ -66,6 +83,41 @@ def count_passes(scores):
 marks = [4, 6, 9]
 print(count_passes(marks))
 ```
+
+### Want to learn how to explain your code?
+
+If you chose **1**, your first lesson follows your PPR. You can also type **Learn** or ask **Teach me about loops**. Each lesson gives you useful phrases, two sentence patterns and one example from your code.
+
+Type **Next** when you’re ready for another topic. You can send an FRQ at any time.
+
+<details>
+<summary>See the six topics and a sample lesson</summary>
+
+| Ask about | You’ll learn to explain |
+| --- | --- |
+| Iteration | What a loop does and when it stops |
+| Selection | What happens when a condition is true or false |
+| Procedures | How a function uses its inputs |
+| Lists | What a list stores and how your code uses it |
+| Abstraction | How lists and functions save you work |
+| Testing and Errors | How to check a result and explain a mistake |
+
+**Iteration**
+
+**Useful phrases** · processes one item at a time · adds one to the count · stops when
+
+**Sentence patterns**
+
+- The loop processes one [item] at a time. It [action] whenever [condition].
+- It stops when [stopping rule].
+
+**Your code**
+
+The loop processes one score at a time. It adds one to the count whenever `score >= 6`. It stops when there are no more scores to check.
+
+Say **Next** for Selection or **Menu** for choices.
+
+</details>
 
 ## 3. Check your practice PPR
 
@@ -102,7 +154,7 @@ A built-in function like `print` doesn’t count as a function you wrote. Some l
 The list must **manage complexity**. Here, one loop handles three scores or thirty. Without the list, you might need a separate variable and check for each score.
 
 <details>
-<summary>Compare your practice PPR with the four code segments</summary>
+<summary>See what happens when you send the program by itself</summary>
 
 ## Personalized Project Reference
 
@@ -146,6 +198,8 @@ marks = [4, 6, 9]
 ✅ **Your practice PPR is ready!**
 
 Send me one FRQ at a time. I’ll give you three templates, each with a complete answer based on your code.
+
+Or say **Learn** to practise explaining your code.
 
 </details>
 

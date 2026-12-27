@@ -30,8 +30,8 @@ def build(root=ROOT):
     core = re.sub(r"<!-- native-only -->.*?<!-- /native-only -->\n", "", core, flags=re.S)
     bank = "\n".join(ref.read_text(encoding="utf-8") for ref in refs)
     text = (core + "\n\n# Reference bank for lookup only\n\n" + bank +
-            "\n---\nEnd of reference material. Wait for the learner’s practice program or question "
-            "if neither was provided. Never start a demo automatically.\n\n"
+            "\n---\nEnd of reference material. Follow the learner’s request. If starting without a task, "
+            "show the welcome menu. Never start a demo automatically.\n\n"
             f"End of AP CSP FRQ Mastery {version}\n")
     bundle = io.BytesIO()
     with zipfile.ZipFile(bundle, "w") as archive:
