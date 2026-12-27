@@ -4,7 +4,7 @@
 
 **What’s a repo?** It’s short for *repository*. A repo holds a project’s files and the history of changes to them. You’re in one right now.
 
-**What’s a README?** A file that explains how to use the project. You found it. First task complete. ✅
+**What’s a README?** A file that explains how to use the project. You found it. First task complete.
 
 ## What’s an AI skill?
 
@@ -14,7 +14,7 @@ It’s a set of instructions your AI app can reuse. Someone already wrote the co
 
 Ever looked at a loop and thought, *“I know what it does. How do I say it in English?”* Choose **Learn to explain my code** when you see the menu.
 
-## 1. Say hi 👋
+## 1. Say hi
 
 **Already installed?** Select **AP CSP FRQ Mastery** in your AI app, type **Hi** and press **Send**. If you already see the menu, just pick an option.
 
@@ -70,7 +70,7 @@ Still stuck? Try the text file or ZIP above.
 
 </details>
 
-## 2. Send your Python program 🐍
+## 2. Send your Python program
 
 Attach your full `.py` file or paste the code into the chat. Keep the spaces at the start of each line. Python has strong feelings about those.
 
@@ -246,7 +246,7 @@ Describe one change that would make the function count incorrectly.
 Explain how it would change the result of the call shown.
 ```
 
-## 5. Pick the answer that clicks 💡
+## 5. Pick the answer that clicks
 
 **Did you guess `2`?** Both 6 and 9 pass. The 6 is about to cause trouble.
 
