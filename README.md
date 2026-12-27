@@ -1,18 +1,24 @@
 # AP CSP FRQ Mastery
 
-**Upload your full Python practice program first.** AP CSP FRQ Mastery automatically builds a working **Personalized Project Reference (PPR)** from your code. You don’t need to pick the code sections yourself or send a question yet.
+**AP CSP FRQ Mastery** is an AI skill for practising **free-response questions (FRQs)** in AP Computer Science Principles (AP CSP). An AI skill is a set of instructions your AI app can reuse.
 
-Once you’ve checked your PPR, ask one **free-response question (FRQ)** at a time in the same chat. You’ll get **three complete answers by default**. Choose one, revise it if you like, and memorize it for practice.
+Here’s how to use AP CSP FRQ Mastery in your AI app.
+
+1. **Upload your full Python practice program.** You don’t need to send a question yet.
+2. **Check your Personalized Project Reference (PPR).** AP CSP FRQ Mastery automatically selects four parts of your code for this practice reference.
+3. **Ask one FRQ at a time in the same chat.** You’ll get three complete answers by default. Choose one, revise it if you like, and memorize it for practice.
+
+[Start your first session](#1-start-a-chat)
 
 ## Where am I?
 
 **GitHub** is a website where people store and share projects. It also keeps track of what changes over time.
 
-**Repo** is short for **repository**. Think of it as a folder for one project, with a history of changes. You’re looking at a public repo called `AP-AI-Skills`. Anyone can read its files. This page is the **README**, the guide that explains how to use them.
+**Repo** is short for **repository**. Think of it as a folder for one project, with a history of changes. You’re in `AP-AI-Skills`, the public repo where you can find **AP CSP FRQ Mastery**. This page is the **README**, the guide that explains how to use them.
 
-## What’s an AI skill?
+## How does AP CSP FRQ Mastery help me?
 
-An **AI skill** is a set of instructions your AI app can reuse. This one tells the AI to read your code, answer every part of the question and show why each answer works. You don’t need to write your own clear, detailed prompts. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
+AP CSP FRQ Mastery reads your code, answers each part of your question and shows why each answer works. You don’t need to write your own clear, detailed prompts. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
 
 You don’t need to write your own answer, either. (I’ve seen the emotional damage this causes in class. 😱) Just choose the answer that fits the question and makes the most sense to you. You can memorize it as written or revise it first if you like.
 
@@ -20,10 +26,10 @@ FRQs are open-ended. You can often use different examples or explain the same id
 
 ## 1. Start a chat
 
-Open the AI app your teacher recommends. Installing the skill saves the coaching instructions in an app that supports skills. Copy the message below into a new chat and press **Send**.
+Open the AI app your teacher recommends. Copy the message below into a new chat and press **Send**.
 
 ```text
-Install the ap-csp-frq-mastery skill from https://github.com/Legitao/AP-AI-Skills and start a practice session.
+Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/AP-AI-Skills and start a practice session.
 ```
 
 **Can't install it?** [Open the instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Copy all the text, paste it into a new chat and send it. Continue in that chat. You can skip the installation.
@@ -46,7 +52,7 @@ print(count_passes(marks))
 
 ## 3. Check your working PPR
 
-A PPR shows the parts of your program you’ll use to answer questions. It has **two sections, each with two code excerpts**. The skill always shows these four parts in order.
+A PPR shows the parts of your program you’ll use to answer questions. It has **two sections, each with two code excerpts**. AP CSP FRQ Mastery shows these four parts in order.
 
 | Part | What to look for |
 | --- | --- |
@@ -57,10 +63,10 @@ A PPR shows the parts of your program you’ll use to answer questions. It has *
 
 Each part has the same four fields, **Status**, **Source**, **Code** and **Why**. Source tells you where to look in your file. Why explains how the code fits.
 
-- **Found** means the skill found the code.
+- **Found** means the matching code is shown below.
 - **Missing** means the code wasn’t there.
-- **Unclear** means the skill needs more information to confirm the match.
-- **Locator** means the skill points you to the lines because the excerpt contains comments.
+- **Unclear** means more information is needed to confirm the match.
+- **Locator** gives you the line numbers to check when the code contains comments.
 
 <details>
 <summary>See the full working PPR for the example above</summary>
@@ -134,7 +140,7 @@ marks = [4, 6, 9]
 
 Notice how `marks` becomes `scores` inside the function. It’s still the same list. The loop also appears in two parts of the PPR because it belongs to the function and uses the list.
 
-Check the suggested lines. If you want a different function, say “Use `count_passes` instead.” The skill keeps using your selected code in this chat until you change it.
+Check the suggested lines. If you want a different function, say “Use `count_passes` instead.” AP CSP FRQ Mastery keeps using your selected code in this chat until you change it.
 
 ## 4. Ask your first FRQ
 
@@ -160,7 +166,7 @@ Here are three possible answers. **Each one answers the whole question.**
 
 > I would change the starting value from `count = 0` to `count = 1`. The function counts one extra pass before it checks any scores, so it returns 3 instead of 2.
 
-Choose the answer that’s easiest for you to remember. You can memorize it exactly as written. If you prefer shorter sentences, you can ask the AI to simplify it first.
+Choose the answer that’s easiest for you to remember. You can memorize it exactly as written. If you prefer shorter sentences, you can ask AP CSP FRQ Mastery to simplify it first.
 
 ```text
 Make Option B shorter. Keep the code change, the reason and the result.
@@ -187,4 +193,4 @@ This four-field layout is a study aid for classroom practice. You must create yo
 
 [Try more practice questions](examples.md) · [Download the ZIP if your app asks for a skill file](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip)
 
-**Practice only.** Remove names and personal details. Keep live exams, private test questions and graded Create projects out of the chat. The coach can make mistakes. Check its answer against your code.
+**Practice only.** Remove names and personal details. Keep live exams, private test questions and graded Create projects out of the chat. AP CSP FRQ Mastery can make mistakes. Check each answer against your code.
