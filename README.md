@@ -1,12 +1,14 @@
 # AP CSP FRQ Mastery
 
-**GitHub** is a website where people share projects. A **repo** (short for *repository*) is a folder for a project’s files. You’re reading the **README**, a guide to using this project.
+**GitHub** is a website where people share projects. A **repo** (short for *repository*) is a folder for a project’s files. You’re reading the **README**, the guide to this project.
 
-Practise **free-response questions (FRQs)** for AP Computer Science Principles (AP CSP). Send your Python practice program, then ask one question at a time. You’ll get **three complete answers** to choose from.
+## What does AP CSP FRQ Mastery do?
 
-An **AI skill** is a set of instructions your AI app can reuse. Think of it as a carefully written prompt you don’t have to write yourself. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
+**AP CSP FRQ Mastery** is an AI skill for AP Computer Science Principles (AP CSP). It helps you practise **free-response questions (FRQs)**, where you explain your code in writing.
 
-**For practice only.** Remove names and personal details. Keep live exams, private test questions and graded Create projects out of the chat.
+Send your Python program. AP CSP FRQ Mastery automatically picks four code segments for a practice **Personalized Project Reference (PPR)**. Then ask one FRQ at a time. You’ll get **three complete answers** by default.
+
+An **AI skill** is a set of ready-made instructions your AI app can reuse. Think of it as a carefully written prompt you don’t have to write yourself. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
 
 ## 1. Start a chat
 
@@ -16,15 +18,16 @@ Open the AI app your teacher recommends. Copy this message into a new chat and p
 Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/AP-AI-Skills and start a practice session.
 ```
 
-**Can’t install it?** [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Copy **all** the text into a new chat and send it. Continue with step 2 in that chat.
-
-**App asking for a skill file?** [Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it in your app’s Skills menu.
+- **Can’t install it?** [Open the text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Copy all the text into a new chat and send it. Continue there.
+- **Asked for a skill file?** [Download the ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip) and upload it in your app’s Skills menu.
 
 ## 2. Send your full Python practice program
 
-Attach your `.py` file or paste the code into the chat. Keep the spaces at the start of each line. **Send the program by itself.** You can ask your question later.
+**Practice only.** Remove names and personal details. Don’t share live exams, private test questions or graded Create projects.
 
-Try this example if you don’t have a program handy.
+Attach your `.py` file or paste your code. Keep the spaces at the start of each line. **Send the program first, without a question.**
+
+To follow along, send this example. It counts scores of 6 or higher.
 
 ```python
 def count_passes(scores):
@@ -38,30 +41,38 @@ marks = [4, 6, 9]
 print(count_passes(marks))
 ```
 
-AP CSP FRQ Mastery automatically builds a practice **Personalized Project Reference (PPR)**. It shows four code segments from your program.
-
-**Why do you need a PPR?** College Board requires it for the Create performance task. During the written-response section of the AP exam, the only code from your project you can see is what you included in your final PPR. You won’t have your full Python file.
-
 ## 3. Check your practice PPR
 
-Your PPR has two sections, **Procedure** and **List**. Each has two parts, **i** and **ii**. Check that AP CSP FRQ Mastery picked the function and list you meant to use.
+**Why does the PPR matter?** College Board requires a PPR for the Create performance task. During the written-response section of the exam, **the only code from your project you can see is the code in your final PPR**. You won’t have your full Python file.
+
+Your PPR has two sections, **Procedure** and **List**. Check parts **i** and **ii** in each.
 
 ### Procedure
 
-- **i. Definition** — Find the function you wrote. In the example, `def count_passes(scores):` names the function and its parameter, `scores`. The parameter must affect what the function does.
-- **ii. Call** — Find where the program runs that same function. Here it’s `count_passes(marks)`.
+**i. Definition** — Find the procedure (Python function) you wrote. In `def count_passes(scores):`, the **parameter** `scores` is an input variable. At least one parameter must affect the result or behaviour of the function.
 
-The function must use **sequencing** (steps in order), **selection** (a decision like `if`) and **iteration** (repetition like a `for` loop). A built-in function like `print` doesn’t count as one you wrote. Include a return type if your language requires it. Python doesn’t.
+**ii. Call** — Find where your program runs that function. Here it’s `count_passes(marks)`.
+
+Check that the function uses all three features.
+
+- **Sequencing** — The function sets `count` to zero before checking scores.
+- **Selection** — `if score >= 6` decides whether a score counts.
+- **Iteration** — `for score in scores` repeats the check for each score.
+
+A built-in function like `print` doesn’t count as a function you wrote. Some languages require you to specify a return type. Python doesn’t.
 
 ### List
 
-- **i. Storage** — Find where data goes into a list or another collection. Here, `marks = [4, 6, 9]` stores three scores. An empty list alone isn’t enough.
-- **ii. Use** — Find where the program uses that same data to do its job. Here the loop reads each score and counts passes. Inside the function, `scores` refers to the same list as `marks`.
+**i. Storage** — Find where your program stores data in a list or another collection. Here, `marks = [4, 6, 9]` stores three scores. An empty list alone isn’t enough.
 
-The list must **manage complexity**. One loop handles three scores or thirty. Without the list, you might need a separate variable and check for each score.
+**ii. Use** — Find where your program uses that same data. The loop checks each score and counts passes.
+
+**Why two names?** The call `count_passes(marks)` passes `marks` to the parameter `scores`. Both names refer to the same list.
+
+The list must **manage complexity**. Here, one loop handles three scores or thirty. Without the list, you might need a separate variable and check for each score.
 
 <details>
-<summary>See the four code segments for this example</summary>
+<summary>Compare your practice PPR with the four code segments</summary>
 
 ## Personalized Project Reference
 
@@ -102,26 +113,26 @@ marks = [4, 6, 9]
 
 </details>
 
-In the example PPR, the loop appears twice because it’s part of the function and shows how the list is used.
+In the example PPR, the loop appears in both Procedure (i) and List (ii). It’s part of the function and shows how the list is used.
 
-**Wrong function?** Say “Use `count_passes` instead.” AP CSP FRQ Mastery keeps using your selection in this chat until you change it.
+**Wrong function or list?** Say “Use `count_passes` instead.” AP CSP FRQ Mastery remembers your choice in this chat until you change it.
 
 <details>
-<summary>What if I get a warning instead of a PPR?</summary>
+<summary>Why did I get a warning instead of a PPR?</summary>
 
-A program can run correctly and still lack a required part. For example, if you leave out the final line, you’ll see a warning like this.
+A program can run correctly and still be missing a required part. If you leave out the last line of the example, you’ll see a warning like this.
 
 > **⚠️ Your program does not meet the PPR requirements yet.**
 >
 > **Procedure (ii)** — You defined `count_passes`, but your program never calls it. Add a call and send the updated program.
 
-If you sent only part of your code, AP CSP FRQ Mastery may ask to see more before deciding.
+If you sent only part of your code, AP CSP FRQ Mastery may ask for more before deciding.
 
 </details>
 
 ## 4. Ask one FRQ in the same chat
 
-Put your full program aside. Keep the four PPR segments in front of you, just as you would on exam day. For the example above, send this question.
+Put your full program aside and keep your practice PPR open. Send one complete question from your teacher. If you’re using the example, copy this question.
 
 ```text
 A passing score is 6 or higher.
@@ -133,27 +144,29 @@ Explain how it would change the result of the call shown.
 
 You don’t need to write your own answer, either. (I’ve seen the emotional damage this causes in class. 😱)
 
-FRQs are open-ended. You can often use different examples or explain the same result in different ways. AP CSP FRQ Mastery shows why each answer works. **Choose one complete answer.** You don’t need to combine them.
+**First, check the original result.** Only 6 and 9 pass, so the function returns `2`. Each option below changes one line and explains the new result.
 
-**Option A**
+FRQs are open-ended. Answers can use different approaches or explain the same idea in different ways. **Choose one complete answer.**
 
-> I would change `score >= 6` to `score > 6`. This skips the passing score of 6, so only 9 counts. The function returns 1 instead of 2.
+**Option A — Change which scores pass**
 
-**Option B**
+> I would change `score >= 6` to `score > 6`. This skips 6, so only 9 counts. The function returns 1 instead of 2.
 
-> I would change `count += 1` to `count += 2`. Each passing score adds 2 to the count. The scores 6 and 9 now give a total of 4 instead of 2.
+**Option B — Count each pass twice**
 
-**Option C**
+> I would change `count += 1` to `count += 2`. Each passing score adds 2, so 6 and 9 give a total of 4 instead of 2.
 
-> I would change the starting value from `count = 0` to `count = 1`. The function counts one extra pass before it checks any scores, so it returns 3 instead of 2.
+**Option C — Start the count at 1**
 
-Check the answer against your code. AI can make mistakes. Memorize it as written or ask for a change.
+> I would change `count = 0` to `count = 1`. The function starts with an extra pass before it checks any scores, so it returns 3 instead of 2.
+
+AI can make mistakes. Check your choice against the code, then memorize it as written or ask for a change.
 
 ```text
 Make Option B shorter. Keep the code change, the reason and the result.
 ```
 
-Study the answer together with the question and code. If either changes, check that your answer still fits.
+Keep the question and code with your answer when you study. If either changes, check that your answer still fits.
 
 <details>
 <summary>How do I get more or fewer answers?</summary>
