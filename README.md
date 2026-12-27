@@ -1,19 +1,46 @@
-# AP-AI-Skills
-## AP CSP Python practice
+# AP CSP • Practice explaining your Python code
 
-Copy this message into an AI agent that supports installing skills from GitHub.
+Practice writing short answers about how your Python code works. All you need is **one practice question and a few lines of Python**. You can try the example below right away.
 
-> Install the ap-csp-practice skill from https://github.com/Legitao/AP-AI-Skills and ask me for my Python practice code and one practice question.
+## 1. Start a chat
 
-如果你的 AI 助手支持从 GitHub 安装技能，可以直接复制下面这句话。
+Open the AI app your teacher recommends. Copy the message below into a new chat and press **Send**.
 
-> 请从 https://github.com/Legitao/AP-AI-Skills 安装 ap-csp-practice 技能，然后向我要 Python 练习代码和一道练习题。
+```text
+Install the ap-csp-practice skill from https://github.com/Legitao/AP-AI-Skills and start a practice session.
+```
 
-### Other ways to start
+**Can't install it?** [Open the instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/CSP-Practice.txt). Copy all the text, paste it into a new chat and send it. Continue in that chat. You can skip the installation.
 
-- **Upload a skill** — [Download the skill ZIP](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-practice.zip) and select it in your app’s skill import menu.
-- **Use any chat** — [Open the plain-text instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/CSP-Practice.txt), copy the whole file into a new chat and send your code and one question.
+## 2. Try your first question
 
-Try [a classroom example](examples.md). After reading the feedback, hide it and explain the key line in your own words.
+Copy the whole box below into the same chat, including the question. You don't need to run Python.
 
-Use anonymous practice code only. Keep live exams, secure questions and graded Create submissions out of chat. This independent practice tool includes original examples and no official PDFs. It cannot guarantee a score.
+```text
+def count_passes(scores):
+    count = 0
+    for score in scores:
+        if score >= 6:
+            count += 1
+    return count
+
+count_passes([4, 6, 9])
+
+What value does the function return? Explain why the score 6 counts.
+```
+
+## 3. Write your own answer
+
+The coach will show a short example and point to the line that explains it. If you see several answers, choose one you understand.
+
+Hide the example. Write your own answer in English. If you're stuck, start with **“The function returns ___ because ___.”**
+
+Send your answer back in the same chat for feedback.
+
+## 4. Use your own practice code
+
+Send the relevant Python code and **one complete practice question** from your teacher. Keep the spaces at the start of each line. If the question asks about a function call, include the line that calls it. If it asks about the first loop, include the start of that section.
+
+[Try more practice questions](examples.md) · [Download the ZIP if your app asks for a skill file](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-practice.zip)
+
+**Practice only.** Remove names and personal details. Keep live exams, private test questions and graded Create projects out of the chat. The coach can make mistakes. Check its answer against your code.
