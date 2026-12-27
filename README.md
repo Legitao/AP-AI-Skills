@@ -1,6 +1,8 @@
 # AP CSP FRQ Mastery
 
-FRQ stands for **free-response question**. Send your Python practice code and one AP Computer Science Principles (AP CSP) practice question. You’ll get **three complete answers by default** to choose from. Pick the one you like best, keep it as written or change the wording, then memorize it for practice.
+**Upload your full Python practice program first.** AP CSP FRQ Mastery automatically builds a working **Personalized Project Reference (PPR)** from your code. You don’t need to pick the code sections yourself or send a question yet.
+
+Once you’ve checked your PPR, ask one **free-response question (FRQ)** at a time in the same chat. You’ll get **three complete answers by default**. Choose one, revise it if you like, and memorize it for practice.
 
 ## Where am I?
 
@@ -26,11 +28,11 @@ Install the ap-csp-frq-mastery skill from https://github.com/Legitao/AP-AI-Skill
 
 **Can't install it?** [Open the instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Copy all the text, paste it into a new chat and send it. Continue in that chat. You can skip the installation.
 
-## 2. Try your first question
+## 2. Upload your full Python practice program
 
-Copy the whole box below into the same chat, including the question. You don't need to run Python.
+Attach your `.py` file in the same chat and press **Send**. If your app doesn’t accept files, paste the full code with the spaces at the start of each line. To try it now, send just this example.
 
-```text
+```python
 def count_passes(scores):
     count = 0
     for score in scores:
@@ -38,12 +40,111 @@ def count_passes(scores):
             count += 1
     return count
 
-count_passes([4, 6, 9])
+marks = [4, 6, 9]
+print(count_passes(marks))
+```
 
+## 3. Check your working PPR
+
+A PPR shows the parts of your program you’ll use to answer questions. It has **two sections, each with two code excerpts**. The skill always shows these four parts in order.
+
+| Part | What to look for |
+| --- | --- |
+| **Procedure (i) — Definition** | A function you wrote. An input affects what it does. It runs steps in order, makes a decision and repeats steps. |
+| **Procedure (ii) — Call** | A line that runs that same function. |
+| **List (i) — Storage** | Where your program puts data into a list. |
+| **List (ii) — Use** | Where your program uses that same list to do something useful. |
+
+Each part has the same four fields, **Status**, **Source**, **Code** and **Why**. Source tells you where to look in your file. Why explains how the code fits.
+
+- **Found** means the skill found the code.
+- **Missing** means the code wasn’t there.
+- **Unclear** means the skill needs more information to confirm the match.
+- **Locator** means the skill points you to the lines because the excerpt contains comments.
+
+<details>
+<summary>See the full working PPR for the example above</summary>
+
+## Working practice PPR
+
+### Procedure (i) — Definition
+
+**Status** Found
+
+**Source** pasted code, lines 1–6
+
+**Code**
+
+```python
+def count_passes(scores):
+    count = 0
+    for score in scores:
+        if score >= 6:
+            count += 1
+    return count
+```
+
+**Why** The function checks each score in order and counts it if it is at least 6.
+
+### Procedure (ii) — Call
+
+**Status** Found
+
+**Source** pasted code, line 9
+
+**Code**
+
+```python
+print(count_passes(marks))
+```
+
+**Why** This line calls `count_passes` and passes `marks` to the parameter `scores`.
+
+### List (i) — Storage
+
+**Status** Found
+
+**Source** pasted code, line 8
+
+**Code**
+
+```python
+marks = [4, 6, 9]
+```
+
+**Why** This line stores three scores in the list `marks`.
+
+### List (ii) — Use
+
+**Status** Found
+
+**Source** pasted code, lines 3–5
+
+**Code**
+
+```python
+    for score in scores:
+        if score >= 6:
+            count += 1
+```
+
+**Why** The loop reads the same list through `scores` and counts passing marks without a separate test for each student.
+
+</details>
+
+Notice how `marks` becomes `scores` inside the function. It’s still the same list. The loop also appears in two parts of the PPR because it belongs to the function and uses the list.
+
+Check the suggested lines. If you want a different function, say “Use `count_passes` instead.” The skill keeps using your selected code in this chat until you change it.
+
+## 4. Ask your first FRQ
+
+For the example above, send this question in the same chat.
+
+```text
 A passing score is 6 or higher. Describe one change that would make the function count incorrectly. Explain how it would change the result of the call shown.
 ```
 
-## 3. Choose an answer to memorize
+## 5. Choose an answer to memorize
 
 Here are three possible answers. **Each one answers the whole question.**
 
@@ -80,22 +181,9 @@ You can ask for any whole number of answers starting at 1. Just say how many you
 
 A new chat starts with three answers. If you ask for a long list, type `Continue` to get the next batch.
 
-## 4. Use your own practice code
+## Practice and assessment
 
-Paste or attach your **full Python practice program**. You can send it on its own or include one complete practice question. Keep the indentation so the AI can see which lines belong together.
-
-The AI will suggest a **practice Personalized Project Reference (PPR)**. Think of it as four bookmarks in your code.
-
-| Bookmark | What it shows |
-| --- | --- |
-| Procedure (i) | The function you defined and how it works |
-| Procedure (ii) | Where your program calls that function |
-| List (i) | Where your program stores data in a list |
-| List (ii) | Where it uses that same list to do something useful |
-
-Check the suggested lines. If you want a different function, just say “Use `count_passes` instead.” Ask your next question in the same chat. If part of the code is missing, the AI will flag it.
-
-Use this to practise with classroom examples. You must create your official PPR independently. [College Board student directions, pages 6–7](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6)
+This four-field layout is a study aid for classroom practice. You must create your official PPR independently. [College Board student directions, pages 6–7](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6)
 
 [Try more practice questions](examples.md) · [Download the ZIP if your app asks for a skill file](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip)
 
