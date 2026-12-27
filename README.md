@@ -146,6 +146,8 @@ You don’t need to write your own answer, either. (I’ve seen the emotional da
 
 The **Template** gives you a sentence pattern. The **Answer** shows how to use it. AP CSP FRQ Mastery fills in the parts in brackets for you.
 
+The three options depend on your question and your code. You can also say “Try a different approach” or “Show answers only.”
+
 In this example, only 6 and 9 pass, so the original result is 2. Each option changes just one line.
 
 **Option A — Change first**
@@ -201,5 +203,17 @@ Each new chat starts with three answers. Ask for any whole number starting at 1.
 For a long list, type `Continue` to get the next batch.
 
 </details>
+
+## Browse the examples (optional)
+
+You can start practising without opening these files. Each link has a Python demo and three example answers for each of four questions. The questions are paraphrased from [College Board’s released papers](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam/past-exam-questions). The templates and answers are original practice examples.
+
+| Release | 1 | 2(a) | 2(b) | 2(c) |
+| --- | --- | --- | --- | --- |
+| [2024 Set 1](references/2024-set-1.md) | A valid input | What the first loop does | Two calls that take different paths | Validate every list element |
+| [2024 Set 2](references/2024-set-2.md) | Users and their needs | When the first condition is false | Different argument, same outcome | Parameters and complexity |
+| [2025 Set 1](references/2025-set-1.md) | Output and functionality | Make the first condition true | Introduce an error in the procedure | Append several elements |
+| [2025 Set 2](references/2025-set-2.md) | Unexpected or invalid input | Make the first condition false | Introduce an error in List (ii) | Maintaining a procedure |
+| [2026](references/2026.md) | Documentation for another programmer | Why the first loop stops | An accepted call that exposes a fault | Manage complexity without the list |
 
 [Try another practice question](examples.md)
