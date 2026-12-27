@@ -2,10 +2,16 @@
 
 **AP CSP FRQ Mastery** is an AI skill for practising **free-response questions (FRQs)** in AP Computer Science Principles (AP CSP). An AI skill is a set of instructions your AI app can reuse.
 
-Here’s how to use AP CSP FRQ Mastery in your AI app.
+## What’s a PPR, and why do I need one?
+
+Your **Personalized Project Reference (PPR)** is a short guide to your own program. It shows four pieces of code. Two show a function you wrote and where you call it. The other two show where you store data in a list and how you use that list.
+
+Some FRQs ask about a specific part of your PPR. For example, if a question asks about the first loop in your Procedure section, that loop might be halfway down your Python file. Your PPR helps you find the right loop so you can explain what it does.
+
+## How do I get started?
 
 1. **Upload your full Python practice program.** You don’t need to send a question yet.
-2. **Check your Personalized Project Reference (PPR).** AP CSP FRQ Mastery automatically selects four parts of your code for this practice reference.
+2. **Check your practice PPR.** AP CSP FRQ Mastery builds it for you. Make sure it picked the function and list you want to practise with.
 3. **Ask one FRQ at a time in the same chat.** You’ll get three complete answers by default. Choose one, revise it if you like, and memorize it for practice.
 
 [Start your first session](#1-start-a-chat)
@@ -52,7 +58,7 @@ print(count_passes(marks))
 
 ## 3. Check your working PPR
 
-A PPR shows the parts of your program you’ll use to answer questions. It has **two sections, each with two code excerpts**. AP CSP FRQ Mastery shows these four parts in order.
+Your PPR has **two sections, Procedure and List**. Each section shows two pieces of code.
 
 | Part | What to look for |
 | --- | --- |
