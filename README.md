@@ -1,6 +1,6 @@
-# AP CSP • Practice explaining your Python code
+# AP CSP FRQ Mastery
 
-This page helps you practise writing short answers about your Python code. You can start with the example below. You don’t need a GitHub account.
+FRQ stands for **free-response question**. In an FRQ, you write your own answer. This skill helps you explain how your Python code works. You can start with the example below. You don’t need a GitHub account.
 
 ## Where am I?
 
@@ -21,10 +21,10 @@ For example, suppose a question asks why a score of 6 counts as a pass. The coac
 Open the AI app your teacher recommends. Installing the skill saves the coaching instructions in an app that supports skills. Copy the message below into a new chat and press **Send**.
 
 ```text
-Install the ap-csp-practice skill from https://github.com/Legitao/AP-AI-Skills and start a practice session.
+Install the ap-csp-frq-mastery skill from https://github.com/Legitao/AP-AI-Skills and start a practice session.
 ```
 
-**Can't install it?** [Open the instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/CSP-Practice.txt). Copy all the text, paste it into a new chat and send it. Continue in that chat. You can skip the installation.
+**Can't install it?** [Open the instructions](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/AP-CSP-FRQ-Mastery.txt). Copy all the text, paste it into a new chat and send it. Continue in that chat. You can skip the installation.
 
 ## 2. Try your first question
 
@@ -55,6 +55,6 @@ Send your answer back in the same chat for feedback.
 
 Send the relevant Python code and **one complete practice question** from your teacher. Keep the spaces at the start of each line. If the question asks about a function call, include the line that calls it. If it asks about the first loop, include the start of that section.
 
-[Try more practice questions](examples.md) · [Download the ZIP if your app asks for a skill file](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-practice.zip)
+[Try more practice questions](examples.md) · [Download the ZIP if your app asks for a skill file](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip)
 
 **Practice only.** Remove names and personal details. Keep live exams, private test questions and graded Create projects out of the chat. The coach can make mistakes. Check its answer against your code.
