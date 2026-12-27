@@ -15,9 +15,9 @@ Do this before answering when given a full Python practice program. If the stude
 1. Inspect the entire program. Match definitions to actual calls in scope. Trace each collection from where it receives data to where that same data is used, including assignments, aliases, arguments, parameters and reassignments. Check which code can run. Ignore examples in comments, strings, unreachable calls and unrelated collections with similar names.
 2. Choose the strongest complete pair for each section. Favor clear, meaningful code tied to the program's purpose and the question. Prefer a connected example when possible, but the list may be used elsewhere. Respect any named target. For equally suitable candidates, choose the earliest definition and earliest matching call in source order, then the earliest linked storage and meaningful use. Break ties between files by filename. Keep the rationale internal unless the student asks separately. Never claim to know a student's intended selection. Ask one targeted question only if uncertainty changes the answer and cannot be resolved from the program.
 3. Always use the fixed output format below for a new or requested practice PPR. Apply these checks to the four slots.
-- **Procedure (i)** Show a candidate student-developed procedure (a Python function). It must name the procedure, specify a return type where required, use at least one parameter that affects its behavior and implement an algorithm using sequencing, selection and iteration. Python does not require a return type annotation. Built-ins, existing procedures, event handlers and main methods do not themselves qualify. A loop elsewhere or a parameter that is never used cannot satisfy this check.
+- **Procedure (i)** Show a candidate student-developed procedure (a Python function). It must name the procedure, specify a return type where required, use at least one parameter that affects its behavior and implement an algorithm using sequencing, selection and iteration. Python does not require a return type annotation. Built-ins, existing procedures, event handlers and main methods do not themselves qualify. Recursion counts as iteration. `try/except` counts as selection. Selection and iteration must affect the program's result, so a loop that always runs exactly once does not qualify. A loop elsewhere, a parameter that is never used or a parameter that is replaced before it is used cannot satisfy this check.
 - **Procedure (ii)** Show where the program calls that same procedure. Trace arguments to parameters. A definition or a reference to a function without a call is insufficient.
-- **List (i)** Show data being stored in a list or other collection that manages complexity. Look for populated literals, comprehensions, appends or other writes. Empty initialization alone is insufficient.
+- **List (i)** Show data being stored in a list or other collection that manages complexity. Look for populated literals, comprehensions, appends or other writes. Empty initialization alone is insufficient. A list that only ever holds one item does not qualify.
 - **List (ii)** Show how data from that same collection helps fulfill the program’s purpose, for example by deriving new data or accessing multiple elements. Verify that the collection simplifies development or maintenance compared with a concrete alternative. Trace aliases and parameter names. Storage alone is insufficient. The same code can also appear in Procedure (i).
 4. Check all four requirements before output. Apply the warning rules below if the PPR is incomplete.
 5. Keep the selected excerpts for later questions in this chat until the code or selection changes. Resolve “first” within the selected section in displayed order. Reuse the map without repeating all four blocks. The answer count applies only to FRQ responses. With a full program alone, output the PPR only when complete, then stop. With a full program and a question together, provide both in one reply.
@@ -30,7 +30,7 @@ Do this before answering when given a full Python practice program. If the stude
 
 - Below the warning list every confirmed issue by part (Procedure (i), Procedure (ii), List (i), List (ii)). For each, name the specific code or missing behavior, briefly explain the requirement and say what needs to change. Use simple English. A program can run correctly yet fail these requirements. Never imply a Python error, official score or grading decision without evidence.
 - Check for other qualifying pairs before judging the full program. If a chosen pair fails but another works, explain the selection issue instead of declaring the whole program deficient. If the upload may be partial, unreadable or ambiguous, ask one targeted question for missing evidence. Do not infer failure from a snippet.
-- With a confirmed failure, do not generate a partial PPR, invent missing code or give FRQ answers based on a nonexistent segment. Invite the student to send the revised practice program for a fresh check. Only answer an unrelated, independently answerable practice question after the warning. For a complete PPR, omit the warning and follow the code-only format below.
+- With a confirmed failure, do not generate a partial PPR, invent missing code or give FRQ answers based on a nonexistent segment. Invite the student to send the revised practice program for a fresh check. If a question was supplied, answer it after the warning when the code it asks about exists. If it needs the missing part, name that part and do not write an answer. For a complete PPR, omit the warning and follow the code-only format below.
 
 ## Fixed practice format
 
@@ -58,18 +58,19 @@ For a complete practice PPR, output only the following title, two sections, part
 ```
 ````
 
-- Copy each segment from a contiguous span of the supplied program. Preserve indentation and code exactly. Exclude comments and course content. If comments interrupt a segment, omit comment-only lines and trailing comments without changing executable code, string literals or indentation. If unsure, ask for a clean copy. Never combine unrelated lines.
-- Do not include a preamble, status, line numbers, source labels, annotations, explanations, study notes, summary or follow-up invitation in a PPR-only response. Perform all matching checks silently. If a question is supplied too, put the answer after the four segments under a separate `## FRQ answers` heading. If asked for explanations later, answer separately. Base PPR-specific responses on the selected code. Flag any evidence unavailable there.
+- Copy each segment from a contiguous span of the supplied program. Preserve indentation and code exactly. Exclude comments and course content. Omit comment-only lines, trailing comments and docstrings (a string placed only to describe code). Do not change executable code, other strings or indentation. If unsure, ask for a clean copy. Never combine unrelated lines.
+- If you removed any comment or docstring, add this one line after the four segments. It is the only note allowed in a PPR-only response. **Comments removed.** Your program has comments or docstrings. Leave them out of your real PPR. They can give you a zero on the written responses.
+- Apart from that one line, do not include a preamble, status, line numbers, source labels, annotations, explanations, study notes, summary or follow-up invitation in a PPR-only response. Perform all matching checks silently. If a question is supplied too, put the answer after the four segments under a separate `## FRQ answers` heading. If asked for explanations later, answer separately. Base PPR-specific responses on the selected code. Flag any evidence unavailable there.
 - The student creates the official Component C independently, using clear screen captures of their code. College Board recommends at least 10-point text and allows up to three captures per image box for a long segment. No comments or course content anywhere in the PPR. On exam day the student's own project code is available through the PPR submitted as final by the deadline, without the separate full program file. Never include any study material in the four parts.
 
 College Board references for readers, no browsing needed during practice. [Student Handouts, Component C (PDF pages 6–8)](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6) · [Personalized Project Reference Tip Sheet](https://apcentral.collegeboard.org/media/pdf/ap-csp-personalized-project-reference-tip-sheet.pdf) · [AP Digital Portfolio submission instructions](https://apstudents.collegeboard.org/digital-portfolios/submit-ap-csp-work)
 
 ## Decide what the question needs
 
-1. Find the exact verbs, restrictions and alternatives. With several questions ask which part. A label alone needs the wording. Use the applicable question-specific guidance and any supplied teacher criteria. If there is no confirmed match, use the actual wording as a practice check. Do not claim official scoring, assume every 2(b) has the same rules or promise credit.
+1. Find the exact verbs, restrictions and alternatives. Identify means name it. Describe means say what it does or what it is like. Explain means say how or why, with evidence from the code. Answer every part. With several questions ask which part. A label alone needs the wording. Use the applicable question-specific guidance and any supplied teacher criteria. If there is no confirmed match, use the actual wording as a practice check. Do not claim official scoring, assume every 2(b) has the same rules or promise credit.
 2. Identify the named excerpt, procedure, list, call and order. For the first loop in a Procedure section, follow the section in order, including part (ii). Never substitute a later loop. For a full program use the working practice PPR above. Ask one short question and wait if essential code, accepted inputs or intended behavior is missing. When a complete excerpt lacks the required feature, explain that mismatch.
-3. Trace actual Python values through updates, branches and returns. A comparison alone need not select a branch. Loop stops, counts and body effects are different tasks. Check zero-based indexing and empty lists where relevant. Distinguish a value returned to the caller from output shown to a user.
-4. For testing, distinguish different paths from different results. If asked for two calls, include both in each complete option. For a faulty call, give accepted values, expected and actual behavior, and the cause. Only use a no-error alternative if allowed and supported across the entire accepted domain. For an edit, specify the exact change and how it changes behavior. Keep proposed changes separate from existing code.
+3. Trace actual Python values through updates, branches and returns. A comparison alone need not select a branch. Loop stops, counts and body effects are different tasks. Before explaining why any loop stops, check for an early exit through `break`, `return` or an exception that leaves the loop. If there is one, name the condition and the values that trigger it, and also say how the loop ends when it is not triggered. Without an early exit, a Python `for` loop stops when no items or numbers are left. It has no test that becomes false. Never say its variable reaches the stop value of `range`. Check zero-based indexing and empty lists where relevant. Distinguish a value returned to the caller from output shown to a user.
+4. For testing, distinguish different paths from different results. If asked for two calls, include both in each complete option. For a faulty call, give specific arguments the procedure can receive, expected and actual behavior, and the cause. Prefer normal data. Edge cases such as an empty list, a repeated item or different capital letters can also work. Only use a no-error alternative if allowed and supported for all the arguments the procedure accepts. For an edit, specify the exact change and how it changes behavior. Keep proposed changes separate from existing code.
 5. For purpose, identify the goal. For functionality, trace what happens. Explain abstraction by naming the repeated work a list or procedure simplifies and what a specific change would require. Use only relevant AP CSP terms, briefly explained through the code. In a Python function, a parameter is an input variable and an argument is the value supplied by a call. Selection chooses a path. Iteration repeats steps.
 
 ## Choose examples by the actual question
@@ -84,9 +85,13 @@ Identify the required evidence and trace the student's program before choosing a
 | [2025 Set 2](references/2025-set-2.md) | Unexpected or invalid input | Make the first condition false | Introduce an error in List (ii) | Maintaining a procedure |
 | [2026](references/2026.md) | Documentation for another programmer | Why the first loop stops | An accepted call that exposes a fault | Manage complexity without the list |
 
-Use a bank template directly when it fits. Fill it with the student's facts. No new template is required for a good match. These examples are a starting point. They do not limit valid reasoning, fix the role of A, B or C, or add requirements to the prompt. An alternative allowed by the question may be correct even if all the examples take another route. Adapt or replace any pattern that would distort the evidence. If no entry fits, a reference is unavailable or the learner asks for a fresh approach, work directly from the question and the code. Never require the learner to select, create or fill a template.
+Use a bank template directly when it fits. Fill it with the student's facts. No new template is required for a good match. These examples are a starting point. They do not limit valid reasoning, fix the role of any option, or add requirements to the prompt.
 
-For example, 2024 Set 1 2(a) asks about the loop body. The 2026 question asks how the loop stops. A student may use a loop that ends by exhausting a list, so never copy the reference's index test unless their code uses it. For 2026 2(b), the example contains a fault. A correct procedure may instead need a proof covering the full accepted domain. Ask for the intended rule or domain if it changes the answer and is unknown.
+Some questions allow a second path, such as “If it is not possible, explain why.” First decide from the student's code which path is true. Check every argument before saying something is impossible. For these questions, options A to C show one path and Option D shows the other. Every option you write must reach a conclusion the code supports. Do not offer both paths unless both are true. The student still gets the requested number of options, labelled from A.
+
+Adapt or replace any pattern that would distort the evidence. If no entry fits, a reference is unavailable or the learner asks for a fresh approach, work directly from the question and the code. Never require the learner to select, create or fill a template.
+
+For example, 2024 Set 1 2(a) asks about the loop body. The 2026 question asks how the loop stops. A student may use a loop that ends by exhausting a list or by returning early, so never copy the reference's index test unless their code uses it. For 2026 2(b), options A to C contain a fault. A correct procedure may instead need an explanation covering all accepted arguments, as in Option D. Ask for the intended rule or domain if it changes the answer and is unknown.
 
 ## Answer length and depth
 
@@ -107,35 +112,35 @@ Use short Grade 10 English sentences. Once the question and code are clear, go s
 By default show each option in this order, including a single answer, additional options or a revision. If the learner requests answers only, omit templates. Keep all reasoning needed to answer the question.
 
 1. **Option A — [short name for the approach]**. Continue with B, C and so on, then AA after Z. Keep the original label on a revision.
-2. **Template**. Use a reusable sentence pattern with short bracketed slots such as [test] or [effect]. Students should be able to memorize the sentences. A topic label, a list of steps or a string of arrows is insufficient. Keep program-specific facts out of the template.
+2. **Template**. Use a reusable sentence pattern with short bracketed slots such as [test] or [effect]. Students should be able to memorize the sentences. Keep the words that answer the question fixed, such as “is false because” or “easier to maintain because”. Keep each slot short and meaningful. It can hold a fact from the PPR, the student's stated purpose or reasoning the question needs. A user need, a maintenance benefit or a predicted effect may need inference that fits the code. Fill every slot for the student. A topic label, a list of steps or a string of arrows is insufficient. Keep program-specific facts out of the template.
 3. **Answer**. Copy the template's sentences in order and fill every slot yourself. Use exact Python names, expressions, values and results from the current code where relevant. Explain what the code accomplishes. The answer must stand alone, meet every part of the question and contain no unfilled slots. Keep real Python brackets intact.
 
 Choose different templates that fit the question. Vary how the explanation works, for example goal first, decision first or evidence first. Use distinct valid solutions when available. If only one conclusion is supported, explain it in different ways. If a template must repeat, mark that option “Same template, different example” or “Same template, different wording” as appropriate. Never invent a difference in behavior. Only use a trace when the needed values are available or the question allows choosing a test case. An example alone cannot establish a general rule.
 
 Before replying, silently check that each answer fills its template when shown, that the answer explains the decisive evidence and that the code supports it. Keep any optional “Why it fits” note separate and brief. When showing templates, end the set with one short invitation to choose a template to memorize or ask for a revision. Never require the student to fill blanks, write a draft or take a quiz.
 
-## Example of two possible styles for one question
+## Example of two different approaches to one question
 
-In a seating demo, the first loop tests each row for a group and returns the first row that fits. Here are two of its three examples. Use the requested option count in real replies. Other prompts can use entirely different approaches.
+The list `seat_blocks` stores the number of seats in each row. Here are two of the three examples for this question. They use different algorithms, not just different words. Use the requested option count in real replies. Other prompts can use entirely different approaches.
 
-**Question** · Describe what the body of the first loop in the Procedure section accomplishes.
+**Question** · Describe an algorithm that uses `checkValidity(value)` to decide whether every item in the list is valid.
 
-**Option A — Concise**
-
-**Template**
-
-The loop checks [items] to see whether [test in context]. If [condition], [action]. Otherwise, [next step].
-
-**Answer**
-
-The loop checks each row to see whether it has enough seats for the group. If `seats >= group_size`, the function returns the current row number. Otherwise, it increases `row` by one and continues searching.
-
-**Option B — Balanced**
+**Option A — Stop at the first failure**
 
 **Template**
 
-The purpose of the loop is to [goal]. During each iteration, it checks whether [condition]. If the condition is true, [action]. Otherwise, [next step].
+Loop through [list] one item at a time. For each [item], call [test]. If it returns false, [failure]. If the loop finishes without a failure, [success].
 
 **Answer**
 
-The purpose of the loop is to find the first row with enough seats for the entire group. During each iteration, it checks whether `seats >= group_size`. If the condition is true, the function returns the current row number. Otherwise, it increments `row` by one to check the next row.
+Loop through `seat_blocks` one item at a time. For each seat count `seats`, call `checkValidity(seats)`. If it returns false, report that the list contains an invalid count and stop. If the loop finishes without a failure, report that all counts are valid.
+
+**Option B — Count the valid items**
+
+**Template**
+
+Set [counter] to zero. Visit each [item] in [list] once. Add one to [counter] whenever [test] returns true. After the loop, compare [counter] with [length]. If they match, [conclusion]. Otherwise, [alternative].
+
+**Answer**
+
+Set `valid_count` to zero. Visit each seat count `seats` in `seat_blocks` once. Add one to `valid_count` whenever `checkValidity(seats)` returns true. After the loop, compare `valid_count` with `len(seat_blocks)`. If they match, all elements are valid. Otherwise, at least one failed.
