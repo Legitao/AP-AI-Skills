@@ -84,7 +84,13 @@ Your list must help **manage complexity**. In this example, one loop can count p
 
 **What goes in the official PPR?** Use clear screenshots of your code. College Board recommends text of at least 10 points. Each image box can hold up to three screenshots for a long segment. Leave out comments and course content everywhere in the PPR.
 
-In chat, AP CSP FRQ Mastery shows the four code segments as text in the same order. If it can’t identify a required segment, it will tell you what’s missing before showing a complete PPR.
+In chat, AP CSP FRQ Mastery shows the four code segments as text in the same order. If your full program is missing a required part, you’ll see a warning like this instead.
+
+> **⚠️ Your program does not meet the PPR requirements yet.**
+>
+> **Procedure (ii)** — You defined `count_passes`, but your program never calls it. Add a call to `count_passes` and send the updated program.
+
+Your program can run correctly and still be missing something the PPR requires. If you sent only part of your program, AP CSP FRQ Mastery may ask for more code before deciding.
 
 <details>
 <summary>See the full working PPR for the example above</summary>

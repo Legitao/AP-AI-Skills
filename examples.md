@@ -99,3 +99,25 @@ results = [14, 11, 12, 10]
 </details>
 
 The first loop in the Procedure section counts the times below 12. The earlier title loop is outside that section. Try removing line 14. The procedure call is then missing, and there is no evidence that the list in `results` is passed to `times`.
+
+### Check the warning
+
+Send this as your complete practice program. It calculates the total correctly, but there is no call to the procedure you wrote.
+
+```python
+def count_fast(times, limit):
+    count = 0
+    for seconds in times:
+        if seconds < limit:
+            count += 1
+    return count
+
+results = [14, 11, 12, 10]
+print(sum(results))
+```
+
+Expect the following warning instead of a PPR.
+
+> **⚠️ Your program does not meet the PPR requirements yet.**
+>
+> **Procedure (ii)** — Your program calls `sum` and `print`, but it never calls `count_fast`. Call `count_fast` with the race times and a time limit, then send the revised practice program.
