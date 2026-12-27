@@ -1,10 +1,24 @@
 # AP CSP • Practice explaining your Python code
 
-Practice writing short answers about how your Python code works. All you need is **one practice question and a few lines of Python**. You can try the example below right away.
+This page helps you practise writing short answers about your Python code. You can start with the example below. You don’t need a GitHub account.
+
+## Where am I?
+
+**GitHub** is a website where people store and share projects. It also keeps track of what changes over time.
+
+**Repo** is short for **repository**. Think of it as a folder for one project, with a history of changes. You’re looking at a public repo called `AP-AI-Skills`. Anyone can read its files. This page is the **README**, the guide that explains how to use them.
+
+## What’s an AI skill?
+
+An **AI skill** is a set of instructions your AI app can reuse for a particular task. This one tells the AI how to coach you through an AP Computer Science Principles (AP CSP) practice question.
+
+**How does that help you?** You don’t have to figure out how to ask the AI for a good explanation each time. Just send **your Python practice code and one question** in your AI chat. Keep your work off this public page.
+
+For example, suppose a question asks why a score of 6 counts as a pass. The coach can point you to `score >= 6` and help you explain what the equals sign changes. Then you write your own answer and ask for feedback.
 
 ## 1. Start a chat
 
-Open the AI app your teacher recommends. Copy the message below into a new chat and press **Send**.
+Open the AI app your teacher recommends. Installing the skill saves the coaching instructions in an app that supports skills. Copy the message below into a new chat and press **Send**.
 
 ```text
 Install the ap-csp-practice skill from https://github.com/Legitao/AP-AI-Skills and start a practice session.
