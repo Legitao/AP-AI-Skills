@@ -177,14 +177,3 @@ For a long list, type `Continue` to get the next batch.
 </details>
 
 [Try another practice question](examples.md)
-
-## Your official PPR
-
-Your chat shows practice code as text. For the **Create performance task**, College Board requires you to prepare your own PPR (Component C) independently.
-
-- Use clear screenshots of your code. College Board recommends at least 10-point text.
-- For a long segment, you can use up to three screenshots per image box.
-- Leave out comments and course content everywhere in the PPR.
-- Submit your PPR **as final** in the AP Digital Portfolio by the deadline so it’s available on exam day.
-
-[Student Handouts, Component C (PDF pages 6–8)](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6) · [Personalized Project Reference Tip Sheet](https://apcentral.collegeboard.org/media/pdf/ap-csp-personalized-project-reference-tip-sheet.pdf) · [AP Digital Portfolio submission instructions](https://apstudents.collegeboard.org/digital-portfolios/submit-ap-csp-work)
