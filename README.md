@@ -1,6 +1,6 @@
 # AP CSP FRQ Mastery
 
-**AP CSP FRQ Mastery** is an AI skill for practising **free-response questions (FRQs)** in AP Computer Science Principles (AP CSP). An AI skill is a set of instructions your AI app can reuse.
+**AP CSP FRQ Mastery** is an AI skill for practising **free-response questions (FRQs)** in AP Computer Science Principles (AP CSP). An **AI skill** is a set of ready-made instructions that tells your AI how to perform a specific task. Think of it as a carefully written prompt that you can reuse without having to write it yourself every time.
 
 ## What’s a PPR, and why do I need one?
 
