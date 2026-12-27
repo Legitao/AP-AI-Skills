@@ -1,6 +1,6 @@
 # AP CSP FRQ Mastery
 
-FRQ stands for **free-response question**. Send your Python practice code and one AP Computer Science Principles (AP CSP) practice question. You’ll get **two or three complete answers** to choose from. Pick the one you like best, keep it as written or change the wording, then memorize it for practice.
+FRQ stands for **free-response question**. Send your Python practice code and one AP Computer Science Principles (AP CSP) practice question. You’ll get **three complete answers by default** to choose from. Pick the one you like best, keep it as written or change the wording, then memorize it for practice.
 
 ## Where am I?
 
@@ -45,7 +45,7 @@ A passing score is 6 or higher. Describe one change that would make the function
 
 ## 3. Choose an answer to memorize
 
-Here are two possible answers to the question above. **Either one answers the whole question.**
+Here are three possible answers. **Each one answers the whole question.**
 
 **Option A**
 
@@ -55,6 +55,10 @@ Here are two possible answers to the question above. **Either one answers the wh
 
 > I would change `count += 1` to `count += 2`. Each passing score adds 2 to the count. The scores 6 and 9 now give a total of 4 instead of 2.
 
+**Option C**
+
+> I would change the starting value from `count = 0` to `count = 1`. The function counts one extra pass before it checks any scores, so it returns 3 instead of 2.
+
 Choose the answer that’s easiest for you to remember. You can memorize it exactly as written. If you prefer shorter sentences, you can ask the AI to simplify it first.
 
 ```text
@@ -62,6 +66,19 @@ Make Option B shorter. Keep the code change, the reason and the result.
 ```
 
 Keep the question and code with your answer when you study. If the code or question changes, check whether your answer still fits.
+
+### Want more or fewer answers?
+
+You can ask for any whole number of answers starting at 1. Just say how many you want in the chat.
+
+| What you want | What to type |
+| --- | --- |
+| One answer this time | Give me just 1 answer for this question. |
+| Five answers every time | Give me 5 answers for each question in this chat. |
+| Two more choices for the same question | Give me 2 more answers. |
+| Back to three | Reset the answer count. |
+
+A new chat starts with three answers. If you ask for a long list, type `Continue` to get the next batch.
 
 ## 4. Use your own practice code
 
