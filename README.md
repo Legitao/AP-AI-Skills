@@ -12,7 +12,7 @@ FRQ stands for **free-response question**. Send your Python practice code and on
 
 An **AI skill** is a set of instructions your AI app can reuse. This one tells the AI to read your code, answer every part of the question and show why each answer works. You don’t need to write your own clear, detailed prompts. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
 
-You don’t need to write your own answer, either. Just choose the answer that fits the question and makes the most sense to you. You can memorize it as written or revise it first if you like.
+You don’t need to write your own answer, either. (I’ve seen the emotional damage this causes in class. 😱) Just choose the answer that fits the question and makes the most sense to you. You can memorize it as written or revise it first if you like.
 
 When there are several ways to answer, you’ll see different options. When only one answer fits, you’ll get just that one.
 
