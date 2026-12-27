@@ -1,6 +1,6 @@
 # Try one original classroom demo
 
-Send the code and ONE question. The expected checks below are for the teacher.
+Send the full practice program first. Then send one question at a time in the same chat. Keep the answer checks below out of your message. These examples are for practice only. Create your official Personalized Project Reference (PPR) independently.
 
 ```python
 def pack(weights):
@@ -26,6 +26,8 @@ result = pack([2, -1, 3])
 def can_enter(age):
     return age >= 12
 ```
+
+This procedure has no iteration, so it cannot meet all the requirements for Procedure (i). You can still practise the question below.
 
 Only whole-number ages from 0 through 18 are accepted. Admission starts at age 12. Find an accepted call that produces a wrong decision, or explain why none can.
 
@@ -57,11 +59,43 @@ Then ask “What does the first loop in my Procedure section accomplish?”
 <details>
 <summary>Check your practice PPR</summary>
 
-- Procedure (i) covers lines 5–10. Both parameters affect the count.
-- Procedure (ii) is line 14. The call passes `results` into `times` and 12 into `limit`.
-- List (i) is line 13, which stores the race times.
-- List (ii) covers lines 7–9. The loop reads the same list through `times` and counts the two times under 12. The title loop is outside the selected procedure.
+## Personalized Project Reference
 
-Try removing line 14. The definition remains, but its call is missing. Without that call the program no longer connects `results` to `times`.
+### Procedure
+
+#### i.
+
+```python
+def count_fast(times, limit):
+    count = 0
+    for seconds in times:
+        if seconds < limit:
+            count += 1
+    return count
+```
+
+#### ii.
+
+```python
+print(count_fast(results, 12))
+```
+
+### List
+
+#### i.
+
+```python
+results = [14, 11, 12, 10]
+```
+
+#### ii.
+
+```python
+    for seconds in times:
+        if seconds < limit:
+            count += 1
+```
 
 </details>
+
+The first loop in the Procedure section counts the times below 12. The earlier title loop is outside that section. Try removing line 14. The procedure call is then missing, and there is no evidence that the list in `results` is passed to `times`.

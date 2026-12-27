@@ -4,18 +4,18 @@
 
 ## What’s a PPR, and why do I need one?
 
-College Board requires you to submit a **Personalized Project Reference (PPR)** as part of the AP CSP Create performance task.
+The **Personalized Project Reference (PPR)** is **Component C** of the AP CSP Create performance task. College Board requires you to create it independently and submit it as final in the AP Digital Portfolio by the deadline.
 
 **During the written-response section of the exam, the only code from your project you can see is the code in your final PPR.** You won’t have access to your full program.
 
-Your PPR must include **four code excerpts in two sections**.
+The PPR has **two sections, Procedure and List**. Each has two program code segments, labelled **i** and **ii**. A procedure in Python is a function.
 
 | Section | (i) | (ii) |
 | --- | --- | --- |
-| **Procedure** | The function you wrote | Where you call that same function |
-| **List** | Where you store data in a list | Where you use that same list to help your program do its job |
+| **Procedure** | Your student-developed procedure | Where your program calls that procedure |
+| **List** | How you store data in a list or other collection | How you use data from that same collection for the program’s purpose |
 
-That’s why you should practise answering FRQs with only those four excerpts in front of you. Try putting your full program aside once you’ve checked your practice PPR.
+That’s why you should practise answering FRQs with only those four code segments in front of you. Try putting your full program aside once you’ve checked your practice PPR.
 
 [College Board’s submission and exam-day instructions](https://apstudents.collegeboard.org/digital-portfolios/submit-ap-csp-work)
 
@@ -69,34 +69,31 @@ print(count_passes(marks))
 
 ## 3. Check your working PPR
 
-Your PPR has **two sections, Procedure and List**. Each section shows two pieces of code.
+Check that your practice PPR shows these four things.
 
-| Part | What to look for |
+| Part | What to look for in Python |
 | --- | --- |
-| **Procedure (i) — Definition** | A function you wrote. An input affects what it does. It runs steps in order, makes a decision and repeats steps. |
-| **Procedure (ii) — Call** | A line that runs that same function. |
-| **List (i) — Storage** | Where your program puts data into a list. |
-| **List (ii) — Use** | Where your program uses that same list to do something useful. |
+| **Procedure (i)** | A function you developed. Its name appears in the `def` line. At least one parameter changes what the function does. Its algorithm uses **sequencing** (steps in order), **selection** (a decision) and **iteration** (repetition). |
+| **Procedure (ii)** | Code that calls that same function, such as `count_passes(marks)`. |
+| **List (i)** | Code that stores data in a list or another collection. Creating an empty list alone doesn’t show data being stored. |
+| **List (ii)** | Code that uses data from the same collection to help the program do its job. It might read several items or calculate something from them. |
 
-For practice, AP CSP FRQ Mastery adds **Status**, **Source** and **Why** around each **Code** excerpt. These notes help you check your choices. Leave them out of your official PPR, which must contain only code screenshots without comments.
+A procedure needs a return type if the language requires one. Python doesn’t require you to write one. A built-in function like `print` doesn’t count as a procedure you developed.
 
-- **Found** means the matching code is shown below.
-- **Missing** means the code wasn’t there.
-- **Unclear** means more information is needed to confirm the match.
-- **Locator** gives you the line numbers to check when the code contains comments.
+Your list must help **manage complexity**. In this example, one loop can count passes for three students or thirty. Without the list, you might need a separate variable and check for each score.
+
+**What goes in the official PPR?** Use clear screenshots of your code. College Board recommends text of at least 10 points. Each image box can hold up to three screenshots for a long segment. Leave out comments and course content everywhere in the PPR.
+
+In chat, AP CSP FRQ Mastery shows the four code segments as text in the same order. If it can’t identify a required segment, it will tell you what’s missing before showing a complete PPR.
 
 <details>
 <summary>See the full working PPR for the example above</summary>
 
-## Working practice PPR
+## Personalized Project Reference
 
-### Procedure (i) — Definition
+### Procedure
 
-**Status** Found
-
-**Source** pasted code, lines 1–6
-
-**Code**
+#### i.
 
 ```python
 def count_passes(scores):
@@ -107,43 +104,21 @@ def count_passes(scores):
     return count
 ```
 
-**Why** The function checks each score in order and counts it if it is at least 6.
-
-### Procedure (ii) — Call
-
-**Status** Found
-
-**Source** pasted code, line 9
-
-**Code**
+#### ii.
 
 ```python
 print(count_passes(marks))
 ```
 
-**Why** This line calls `count_passes` and passes `marks` to the parameter `scores`.
+### List
 
-### List (i) — Storage
-
-**Status** Found
-
-**Source** pasted code, line 8
-
-**Code**
+#### i.
 
 ```python
 marks = [4, 6, 9]
 ```
 
-**Why** This line stores three scores in the list `marks`.
-
-### List (ii) — Use
-
-**Status** Found
-
-**Source** pasted code, lines 3–5
-
-**Code**
+#### ii.
 
 ```python
     for score in scores:
@@ -151,11 +126,9 @@ marks = [4, 6, 9]
             count += 1
 ```
 
-**Why** The loop reads the same list through `scores` and counts passing marks without a separate test for each student.
-
 </details>
 
-Notice how `marks` becomes `scores` inside the function. It’s still the same list. The loop also appears in two parts of the PPR because it belongs to the function and uses the list.
+Inside the function, `scores` refers to `marks`. It’s still the same list. The loop also appears in two parts of the PPR because it belongs to the function and uses the list.
 
 Check the suggested lines. If you want a different function, say “Use `count_passes` instead.” AP CSP FRQ Mastery keeps using your selected code in this chat until you change it.
 
@@ -206,7 +179,9 @@ A new chat starts with three answers. If you ask for a long list, type `Continue
 
 ## Practice and assessment
 
-You must create your official PPR independently. [College Board student directions, pages 6–7](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6)
+Create your official PPR independently. Check the official directions before submitting.
+
+[Student Handouts, Component C (PDF pages 6–8)](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6) · [Personalized Project Reference Tip Sheet](https://apcentral.collegeboard.org/media/pdf/ap-csp-personalized-project-reference-tip-sheet.pdf) · [AP Digital Portfolio submission instructions](https://apstudents.collegeboard.org/digital-portfolios/submit-ap-csp-work)
 
 [Try more practice questions](examples.md) · [Download the ZIP if your app asks for a skill file](https://raw.githubusercontent.com/Legitao/AP-AI-Skills/main/ap-csp-frq-mastery.zip)
 
