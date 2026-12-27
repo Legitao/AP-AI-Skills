@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 import tempfile
 import unittest
+from urllib.error import HTTPError
+from unittest.mock import MagicMock
 from unittest.mock import patch
 from zipfile import ZipFile
 
@@ -104,3 +106,22 @@ class Updates(unittest.TestCase):
             with self.assertRaises(ValueError):
                 updater.download("untrusted-file")
             self.assertEqual(opener.call_count, 1)
+
+    @patch("time.sleep")
+    @patch("urllib.request.build_opener")
+    def test_transient_error_retry(self, opener, sleep):
+        response = MagicMock()
+        response.__enter__.return_value.status = 200
+        response.__enter__.return_value.read.return_value = self.files["version.json"]
+        def error(code, wait="0"):
+            return HTTPError(updater.BASE, code, "error", {"Retry-After": wait}, None)
+
+        request = opener.return_value.open
+        request.side_effect = [error(503), response]
+        self.assertEqual(updater.check(self.version)["status"], "current")
+        sleep.assert_called_once_with(1)
+        for errors in ([error(403)], [error(503, "60")], [error(503) for _ in range(3)]):
+            request.reset_mock()
+            request.side_effect = errors
+            self.assertEqual(updater.check(self.version)["status"], "unavailable")
+            self.assertEqual(request.call_count, len(errors))

@@ -8,6 +8,8 @@ import json
 from pathlib import Path
 import re
 import tempfile
+import time
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -45,11 +47,20 @@ def download(name):
     request = urllib.request.Request(BASE + name, headers={
         "Cache-Control": "no-cache", "User-Agent": "AP-CSP-FRQ-Mastery"
     })
-    with urllib.request.build_opener(NoRedirect).open(request, timeout=5) as response:
-        data = response.read(limit + 1)
-        if response.status != 200 or len(data) > limit:
-            raise ValueError("Unexpected response")
-        return data
+    opener = urllib.request.build_opener(NoRedirect)
+    for attempt in range(3):
+        try:
+            with opener.open(request, timeout=5) as response:
+                data = response.read(limit + 1)
+                if response.status != 200 or len(data) > limit:
+                    raise ValueError("Unexpected response")
+                return data
+        except urllib.error.HTTPError as error:
+            error.close()
+            if (attempt == 2 or error.code not in (502, 503, 504)
+                    or error.headers.get("Retry-After", "0") not in ("0", "1")):
+                raise
+            time.sleep(1)
 
 
 def check(local, fetch=None):
