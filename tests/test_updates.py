@@ -170,3 +170,40 @@ class Updates(unittest.TestCase):
             self.assertNotRegex(answer, r'\[[a-zA-Z ]+\]')
         self.assertIn("count stays unchanged", comparisons[1])
         self.assertIn("4 is less than 6", comparisons[2])
+
+    def test_phrase_bank(self):
+        bank = (ROOT / "references/phrase-bank.md").read_text(encoding="utf-8")
+        sections = bank.split("\n## ")[1:]
+        self.assertEqual([section.splitlines()[0] for section in sections], [
+            "1 · Program Design, Function, and Purpose",
+            "2(a) · Algorithm Development",
+            "2(b) · Errors and Testing",
+            "2(c) · Data and Procedural Abstraction",
+        ])
+        for section in sections:
+            rows = section.split("| Avoid | Prefer |\n| --- | --- |\n")[1].strip().splitlines()
+            self.assertGreaterEqual(len(rows), 12)
+            self.assertEqual(len(rows), len(set(rows)))
+            for row in rows:
+                left, avoid, prefer, right = row.split("|")
+                self.assertEqual(left + right, "")
+                self.assertTrue(avoid.strip() and prefer.strip())
+                self.assertNotEqual(avoid.strip(), prefer.strip())
+            self.assertIn("[", rows[0].split("|")[2])
+        self.assertIn("The loop processes one item at a time.", sections[1])
+        self.assertIn("buys each affordable item and records its price", sections[0])
+
+        text = self.files[updater.ARTIFACTS["text"]].decode()
+        with ZipFile(io.BytesIO(self.files[updater.ARTIFACTS["zip"]])) as archive:
+            core = archive.read(updater.SKILL + "/SKILL.md").decode()
+            self.assertEqual(archive.read(updater.SKILL + "/references/phrase-bank.md").decode(), bank)
+        self.assertIn("[Phrase Bank](references/phrase-bank.md)", core)
+        self.assertIn("[Phrase Bank](references/phrase-bank.md)", (ROOT / "README.md").read_text())
+        self.assertEqual(text.count(bank), 1)
+        self.assertNotIn("references/phrase-bank.md", text)
+        for source in (core, text):
+            guide = source.split("## Use the Phrase Bank")[1].split("## Template simplicity")[0]
+            self.assertIn("silently consult", guide)
+            self.assertIn("## Review an AI response", guide)
+            self.assertIn("**Avoid → Prefer**", guide)
+            self.assertIn("Propose changes only", guide)

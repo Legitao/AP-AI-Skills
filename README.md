@@ -242,6 +242,16 @@ For a long list, type `Continue` to get the next batch.
 
 </details>
 
+## Find simpler words (optional)
+
+The [Phrase Bank](references/phrase-bank.md) shows how to say the same idea more clearly and fix common mistakes. It covers all four FRQ categories. AP CSP FRQ Mastery uses it automatically.
+
+| Avoid | Prefer |
+| --- | --- |
+| The body of the loop works on one item at a time. | The loop processes one item at a time. |
+
+You can also ask “Make Option A easier to remember. Keep the Python expressions and the reason.”
+
 ## Browse the examples (optional)
 
 You can start practising without opening these files. Each link has a Python demo and at least three example answers for each of four questions. Some questions allow two kinds of answer, such as “If it is not possible, explain why.” For those, **Option D** shows the other kind with its own short program. The questions are paraphrased from [College Board’s released papers](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam/past-exam-questions). The templates and answers are original practice examples.
