@@ -6,7 +6,7 @@
 
 **AP CSP FRQ Mastery** is an AI skill for AP Computer Science Principles (AP CSP). It helps you practise **free-response questions (FRQs)**, where you explain your code in writing.
 
-Send your Python program. AP CSP FRQ Mastery automatically picks four code segments for a practice **Personalized Project Reference (PPR)**. Then ask one FRQ at a time. You’ll get **three complete answers** by default.
+Send your Python program. AP CSP FRQ Mastery automatically picks four code segments for a practice **Personalized Project Reference (PPR)**. Then ask one FRQ at a time. You’ll get **three options** by default. Each one shows a **Template** you can memorize and an **Answer** that fills it in with your code.
 
 An **AI skill** is a set of ready-made instructions your AI app can reuse. Think of it as a carefully written prompt you don’t have to write yourself. (I know, writing a good prompt can feel like a whole extra assignment. 😉)
 
@@ -140,33 +140,51 @@ Describe one change that would make the function count incorrectly.
 Explain how it would change the result of the call shown.
 ```
 
-## 5. Choose an answer to memorize
+## 5. Choose a template to memorize
 
 You don’t need to write your own answer, either. (I’ve seen the emotional damage this causes in class. 😱)
 
-**First, check the original result.** Only 6 and 9 pass, so the function returns `2`. Each option below changes one line and explains the new result.
+The **Template** gives you a sentence pattern. The **Answer** shows how to use it. AP CSP FRQ Mastery fills in the parts in brackets for you.
 
-FRQs are open-ended. Answers can use different approaches or explain the same idea in different ways. **Choose one complete answer.**
+In this example, only 6 and 9 pass, so the original result is 2. Each option changes just one line.
 
-**Option A — Change which scores pass**
+**Option A — Change first**
 
-> I would change `score >= 6` to `score > 6`. This skips 6, so only 9 counts. The function returns 1 instead of 2.
+**Template**
 
-**Option B — Count each pass twice**
+I would replace [old test] with [new test]. This excludes [value], so [effect]. The function returns [new result] instead of [correct result].
 
-> I would change `count += 1` to `count += 2`. Each passing score adds 2, so 6 and 9 give a total of 4 instead of 2.
+**Answer**
 
-**Option C — Start the count at 1**
+I would replace `score >= 6` with `score > 6`. This excludes 6, so only 9 counts. The function returns 1 instead of 2.
 
-> I would change `count = 0` to `count = 1`. The function starts with an extra pass before it checks any scores, so it returns 3 instead of 2.
+**Option B — Result first**
 
-AI can make mistakes. Check your choice against the code, then memorize it as written or ask for a change.
+**Template**
+
+The function would return [wrong result] instead of [correct result] if I changed [old update] to [new update]. Each [item] would [effect], so [calculation].
+
+**Answer**
+
+The function would return 4 instead of 2 if I changed `count += 1` to `count += 2`. Each passing score would add 2, so 6 and 9 would add 4 in total.
+
+**Option C — Cause first**
+
+**Template**
+
+The count should start at [correct value] because [reason]. Replacing [old line] with [new line] would [error], giving [wrong result] instead of [correct result].
+
+**Answer**
+
+The count should start at 0 because no scores have been checked yet. Replacing `count = 0` with `count = 1` would add an extra pass, giving 3 instead of 2.
+
+Pick the template that feels easiest to remember. Check the answer against your PPR. You can also ask for a change.
 
 ```text
 Make Option B shorter. Keep the code change, the reason and the result.
 ```
 
-Keep the question and code with your answer when you study. If either changes, check that your answer still fits.
+If the question or code changes, check which template fits. Use your PPR to find the expressions and values you need.
 
 <details>
 <summary>How do I get more or fewer answers?</summary>

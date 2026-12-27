@@ -98,7 +98,42 @@ results = [14, 11, 12, 10]
 
 </details>
 
-The first loop in the Procedure section counts the times below 12. The earlier title loop is outside that section. Try removing line 14. The procedure call is then missing, and there is no evidence that the list in `results` is passed to `times`.
+<details>
+<summary>Compare three templates and their answers</summary>
+
+**Option A — Goal first**
+
+**Template**
+
+The loop [goal]. It does this by [action] whenever [condition].
+
+**Answer**
+
+The loop counts race times below the limit. It does this by adding 1 to `count` whenever `seconds < limit`.
+
+**Option B — Decision first**
+
+**Template**
+
+If [test] is true, [action and meaning]. Otherwise, [what happens].
+
+**Answer**
+
+If `seconds < limit` is true, the loop adds 1 to `count` for a fast time. Otherwise, it leaves `count` unchanged.
+
+**Option C — Example first**
+
+**Template**
+
+With [input], [values] meet [test], so [effect]. This shows how the loop [general purpose].
+
+**Answer**
+
+With `limit = 12`, only 11 and 10 meet `seconds < limit`, so `count` reaches 2. This shows how the loop counts times strictly below the limit.
+
+</details>
+
+The first loop in the Procedure section counts the times below 12. The earlier title loop is outside that section. Try removing `print(count_fast(results, 12))`. The procedure call is then missing, and there is no evidence that the list in `results` is passed to `times`.
 
 ### Check the warning
 
