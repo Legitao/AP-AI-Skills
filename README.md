@@ -1,6 +1,6 @@
 # AP CSP FRQ Mastery
 
-FRQ stands for **free-response question**. In an FRQ, you write your own answer. This skill helps you explain how your Python code works. You can start with the example below. You don’t need a GitHub account.
+FRQ stands for **free-response question**. Send your Python practice code and one AP Computer Science Principles (AP CSP) practice question. You’ll get **up to three complete answers** to choose from. Pick the one you like best, keep it as written or change the wording, then memorize it for practice.
 
 ## Where am I?
 
@@ -10,11 +10,9 @@ FRQ stands for **free-response question**. In an FRQ, you write your own answer.
 
 ## What’s an AI skill?
 
-An **AI skill** is a set of instructions your AI app can reuse for a particular task. This one tells the AI how to coach you through an AP Computer Science Principles (AP CSP) practice question.
+An **AI skill** is a set of instructions your AI app can reuse. This one tells the AI to read your code, answer every part of the question and show why each answer works. You don’t need to write special instructions or draft an answer first.
 
-**How does that help you?** You don’t have to figure out how to ask the AI for a good explanation each time. Just send **your Python practice code and one question** in your AI chat.
-
-For example, suppose a question asks why a score of 6 counts as a pass. The coach can point you to `score >= 6` and help you explain what the equals sign changes. Then you write your own answer and ask for feedback.
+When there are several ways to answer, you’ll see different options. When only one answer fits, you’ll get just that one.
 
 ## 1. Start a chat
 
@@ -40,16 +38,28 @@ def count_passes(scores):
 
 count_passes([4, 6, 9])
 
-What value does the function return? Explain why the score 6 counts.
+A passing score is 6 or higher. Describe one change that would make the function count incorrectly. Explain how it would change the result of the call shown.
 ```
 
-## 3. Write your own answer
+## 3. Choose an answer to memorize
 
-The coach will show a short example and point to the line that explains it. If you see several answers, choose one you understand.
+Here are two possible answers to the question above. **Either one answers the whole question.**
 
-Hide the example. Write your own answer in English. If you're stuck, start with **“The function returns ___ because ___.”**
+**Option A**
 
-Send your answer back in the same chat for feedback.
+> I would change `score >= 6` to `score > 6`. This skips the passing score of 6, so only 9 counts. The function returns 1 instead of 2.
+
+**Option B**
+
+> I would change `count += 1` to `count += 2`. Each passing score adds 2 to the count. The scores 6 and 9 now give a total of 4 instead of 2.
+
+Choose the answer that’s easiest for you to remember. You can memorize it exactly as written. If you prefer shorter sentences, you can ask the AI to simplify it first.
+
+```text
+Make Option B shorter. Keep the code change, the reason and the result.
+```
+
+Keep the question and code with your answer when you study. If the code or question changes, check whether your answer still fits.
 
 ## 4. Use your own practice code
 
