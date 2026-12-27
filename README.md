@@ -1,6 +1,6 @@
 # AP CSP FRQ Mastery
 
-FRQ stands for **free-response question**. Send your Python practice code and one AP Computer Science Principles (AP CSP) practice question. You’ll get **up to three complete answers** to choose from. Pick the one you like best, keep it as written or change the wording, then memorize it for practice.
+FRQ stands for **free-response question**. Send your Python practice code and one AP Computer Science Principles (AP CSP) practice question. You’ll get **two or three complete answers** to choose from. Pick the one you like best, keep it as written or change the wording, then memorize it for practice.
 
 ## Where am I?
 
@@ -14,7 +14,7 @@ An **AI skill** is a set of instructions your AI app can reuse. This one tells t
 
 You don’t need to write your own answer, either. (I’ve seen the emotional damage this causes in class. 😱) Just choose the answer that fits the question and makes the most sense to you. You can memorize it as written or revise it first if you like.
 
-When there are several ways to answer, you’ll see different options. When only one answer fits, you’ll get just that one.
+FRQs are open-ended. You can often use different examples or explain the same idea in different ways. Even when the code gives a specific result, you can choose how to explain it.
 
 ## 1. Start a chat
 
