@@ -96,6 +96,12 @@ results = [14, 11, 12, 10]
             count += 1
 ```
 
+---
+
+✅ **Your practice PPR is ready!**
+
+Send me one FRQ at a time. I’ll give you three templates, each with a complete answer based on your code.
+
 </details>
 
 <details>

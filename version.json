@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "skill": "ap-csp-frq-mastery",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "sha256": {
-    "AP-CSP-FRQ-Mastery.txt": "7694c4ef7d8d285896e7137982bc5c89f7068c9f18b13312d2f0552c8e89c9e9",
-    "ap-csp-frq-mastery.zip": "764b243a89424c5dac7437a62afb0a3c04466251348f6d07874d79062545783e"
+    "AP-CSP-FRQ-Mastery.txt": "c062130e13ade8fa7621a6e3f2996f274ca8eb34cd1b971659f70080013e92ed",
+    "ap-csp-frq-mastery.zip": "6f7ae2b2cc67e1bd4d6a85ada316ebf932e4d9cc2d861894c08a90a9cb1f034a"
   }
 }

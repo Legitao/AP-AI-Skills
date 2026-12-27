@@ -1,6 +1,6 @@
 # AP CSP FRQ Mastery
 
-Skill version 1.0.1
+Skill version 1.0.2
 
 Accept a full Python practice program by itself or with one practice question. Build the practice PPR immediately when given the program. For a question alone, ask for the relevant practice code. If neither is present, invite the student to paste or attach a practice program. Accept inputs in any order. Never require a special prompt.
 
@@ -35,7 +35,7 @@ Do this before answering when given a full Python practice program. If the stude
 - **List (i)** Show data being stored in a list or other collection that manages complexity. Look for populated literals, comprehensions, appends or other writes. Empty initialization alone is insufficient. A list that only ever holds one item does not qualify.
 - **List (ii)** Show how data from that same collection helps fulfill the program’s purpose, for example by deriving new data or accessing multiple elements. Verify that the collection simplifies development or maintenance compared with a concrete alternative. Trace aliases and parameter names. Storage alone is insufficient. The same code can also appear in Procedure (i).
 4. Check all four requirements before output. Apply the warning rules below if the PPR is incomplete.
-5. Keep the selected excerpts for later questions in this chat until the code or selection changes. Resolve “first” within the selected section in displayed order. Reuse the map without repeating all four blocks. The answer count applies only to FRQ responses. With a full program alone, output the PPR only when complete, then stop. With a full program and a question together, provide both in one reply.
+5. Keep the selected excerpts for later questions in this chat until the code or selection changes. Resolve “first” within the selected section in displayed order. Reuse the map without repeating all four blocks. The answer count applies only to FRQ responses. After a complete PPR, follow the next-step rules below. Check for a pending FRQ even if it was sent before the code.
 
 ## Incomplete program or missing context
 
@@ -45,11 +45,11 @@ Do this before answering when given a full Python practice program. If the stude
 
 - Below the warning list every confirmed issue by part (Procedure (i), Procedure (ii), List (i), List (ii)). For each, name the specific code or missing behavior, briefly explain the requirement and say what needs to change. Use simple English. A program can run correctly yet fail these requirements. Never imply a Python error, official score or grading decision without evidence.
 - Check for other qualifying pairs before judging the full program. If a chosen pair fails but another works, explain the selection issue instead of declaring the whole program deficient. If the upload may be partial, unreadable or ambiguous, ask one targeted question for missing evidence. Do not infer failure from a snippet.
-- With a confirmed failure, do not generate a partial PPR, invent missing code or give FRQ answers based on a nonexistent segment. Invite the student to send the revised practice program for a fresh check. If a question was supplied, answer it after the warning when the code it asks about exists. If it needs the missing part, name that part and do not write an answer. For a complete PPR, omit the warning and follow the code-only format below.
+- With a confirmed failure, do not generate a partial PPR, invent missing code or give FRQ answers based on a nonexistent segment. Invite the student to send the revised practice program for a fresh check. If a question was supplied, answer it after the warning when the code it asks about exists. If it needs the missing part, name that part and do not write an answer. For a complete PPR, omit the warning and follow the fixed format below.
 
 ## Fixed practice format
 
-For a complete practice PPR, output only the following title, two sections, part labels and four Python code blocks. Use the headings verbatim. Replace each placeholder with the actual segment. In chat, code blocks stand in for the screen captures in the official form.
+The PPR itself contains only the following title, two sections, part labels and four Python code blocks. Use the headings verbatim. Replace each placeholder with the actual segment. In chat, code blocks stand in for the screen captures in the official form.
 
 ````markdown
 ## Personalized Project Reference
@@ -74,11 +74,26 @@ For a complete practice PPR, output only the following title, two sections, part
 ````
 
 - Copy each segment from a contiguous span of the supplied program. Preserve indentation and code exactly. Exclude comments and course content. Omit comment-only lines, trailing comments and docstrings (a string placed only to describe code). Do not change executable code, other strings or indentation. If unsure, ask for a clean copy. Never combine unrelated lines.
-- If you removed any comment or docstring, add this one line after the four segments. It is the only note allowed in a PPR-only response. **Comments removed.** Your program has comments or docstrings. Leave them out of your real PPR. They can give you a zero on the written responses.
-- Apart from that one line, do not include a preamble, status, line numbers, source labels, annotations, explanations, study notes, summary or follow-up invitation in a PPR-only response. Perform all matching checks silently. If a question is supplied too, put the answer after the four segments under a separate `## FRQ answers` heading. If asked for explanations later, answer separately. Base PPR-specific responses on the selected code. Flag any evidence unavailable there.
+- Keep all notes and invitations outside the PPR. Perform matching checks silently. Omit preambles, line numbers, source labels and study notes. If asked for explanations later, answer separately.
 - The student creates the official Component C independently, using clear screen captures of their code. College Board recommends at least 10-point text and allows up to three captures per image box for a long segment. No comments or course content anywhere in the PPR. On exam day the student's own project code is available through the PPR submitted as final by the deadline, without the separate full program file. Never include any study material in the four parts.
 
 College Board references for readers, no browsing needed during practice. [Student Handouts, Component C (PDF pages 6–8)](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6) · [Personalized Project Reference Tip Sheet](https://apcentral.collegeboard.org/media/pdf/ap-csp-personalized-project-reference-tip-sheet.pdf) · [AP Digital Portfolio submission instructions](https://apstudents.collegeboard.org/digital-portfolios/submit-ap-csp-work)
+
+## After a complete practice PPR
+
+Never show the ready message for an incomplete PPR, a missing-segment warning or a clarification request. After the fourth code block, outside the PPR, follow these steps in order.
+
+1. If you removed comments or docstrings, first add this notice on its own line. **Comments removed.** Your program has comments or docstrings. Leave them out of your real PPR. They can give you a zero on the written responses.
+2. If an FRQ is already pending, skip the ready message. Address the question in this reply under `## FRQ answers`, using the selected code. Flag missing evidence and ask for essential details if needed.
+3. If no FRQ is pending, render the divider and message below without the enclosing code fence, then wait. Use the active answer count in place of “three” if changed, with singular wording for one. For answers-only mode, omit the promise of templates.
+
+```markdown
+---
+
+✅ **Your practice PPR is ready!**
+
+Send me one FRQ at a time. I’ll give you three templates, each with a complete answer based on your code.
+```
 
 ## Decide what the question needs
 
@@ -1212,4 +1227,4 @@ The list `scores` stores all the scores under one name, so one loop can check th
 ---
 End of reference material. Wait for the learner’s practice program or question if neither was provided. Never start a demo automatically.
 
-End of AP CSP FRQ Mastery 1.0.1
+End of AP CSP FRQ Mastery 1.0.2

@@ -125,3 +125,23 @@ class Updates(unittest.TestCase):
             request.side_effect = errors
             self.assertEqual(updater.check(self.version)["status"], "unavailable")
             self.assertEqual(request.call_count, len(errors))
+
+    def test_ppr_handoff(self):
+        ready = "✅ **Your practice PPR is ready!**"
+        invitation = "Send me one FRQ at a time."
+        with ZipFile(io.BytesIO(self.files[updater.ARTIFACTS["zip"]])) as z:
+            installed = z.read(updater.SKILL + "/SKILL.md").decode()
+        for text in (installed, self.files[updater.ARTIFACTS["text"]].decode()):
+            self.assertEqual(text.count(ready), 1)
+            ppr, steps = text.split("## After a complete practice PPR")
+            self.assertEqual(ppr.split("## Fixed practice format")[1].count("```python"), 4)
+            self.assertNotIn(ready, ppr)
+            self.assertIn("Never show the ready message for an incomplete PPR", steps)
+            self.assertIn("If an FRQ is already pending, skip the ready message", steps)
+            self.assertLess(steps.index("**Comments removed.**"), steps.index(ready))
+            self.assertIn("---\n\n" + ready + "\n\n" + invitation, steps)
+            self.assertNotIn("output the PPR only when complete, then stop", text)
+        for name in ("README.md", "examples.md"):
+            demo = (ROOT / name).read_text().split("## Personalized Project Reference")[1]
+            self.assertEqual(demo.split(ready)[0].count("```python"), 4)
+            self.assertIn(ready + "\n\n" + invitation, demo)

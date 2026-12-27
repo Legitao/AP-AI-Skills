@@ -18,7 +18,7 @@ Open the AI app your teacher recommends. Copy this message into a new chat and p
 Install AP CSP FRQ Mastery (ap-csp-frq-mastery) from https://github.com/Legitao/AP-AI-Skills and start a practice session.
 ```
 
-**Check that it works.** Send the example program in Step 2. You should see four code segments and no explanation.
+**Check that it works.** Send the example program in Step 2. You should see four code segments followed by a message asking you to send an FRQ.
 
 **Didn’t work?** Start a new chat and try one of these.
 
@@ -140,6 +140,12 @@ marks = [4, 6, 9]
         if score >= 6:
             count += 1
 ```
+
+---
+
+✅ **Your practice PPR is ready!**
+
+Send me one FRQ at a time. I’ll give you three templates, each with a complete answer based on your code.
 
 </details>
 
