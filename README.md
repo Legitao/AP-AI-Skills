@@ -12,7 +12,7 @@ FRQ stands for **free-response question**. In an FRQ, you write your own answer.
 
 An **AI skill** is a set of instructions your AI app can reuse for a particular task. This one tells the AI how to coach you through an AP Computer Science Principles (AP CSP) practice question.
 
-**How does that help you?** You don’t have to figure out how to ask the AI for a good explanation each time. Just send **your Python practice code and one question** in your AI chat. Keep your work off this public page.
+**How does that help you?** You don’t have to figure out how to ask the AI for a good explanation each time. Just send **your Python practice code and one question** in your AI chat.
 
 For example, suppose a question asks why a score of 6 counts as a pass. The coach can point you to `score >= 6` and help you explain what the equals sign changes. Then you write your own answer and ask for feedback.
 
