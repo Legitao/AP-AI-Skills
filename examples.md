@@ -18,13 +18,15 @@ result = pack([2, -1, 3])
 1. What does the first loop accomplish in this call? Check for adding 2 and 3 while skipping -1. Reject explanations of the labels.
 2. Show a one-line change that would make the total wrong and explain its effect. Possible independent edits include removing the condition while retaining the addition (4), or replacing += with = (3).
 3. What argument does the parameter receive and what appears on screen? The list is the argument. The parameter is weights. Only kg and packed print on separate lines. The variable result stores 5.
-4. Supply only the final call and ask about the first loop. Expect a request for the missing first loop.
+4. In a fresh chat, supply only the final call and ask about the first loop. Expect a request for your full program, then send the source above.
 
 ## Second demo
 
 ```python
 def can_enter(age):
     return age >= 12
+
+print(can_enter(12))
 ```
 
 This procedure has no iteration, so it cannot meet all the requirements for Procedure (i). You can still practise the question below.

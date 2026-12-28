@@ -32,7 +32,7 @@ Look for this menu.
 >
 > **2. Practise an FRQ** — Get three sample answers based on your code.
 >
-> Reply **1** or **2**, or send your Python practice program.
+> Reply **1** or **2**. Please upload your own Python program files or paste your full code here.
 
 Forgot what to type? Send **Menu**. If your app just says “Hi” back, or you can’t find a skill selector, send **Start AP CSP FRQ Mastery**.
 
@@ -70,13 +70,17 @@ Still stuck? Try the text file or ZIP above.
 
 </details>
 
-## 2. Send your Python program
+## 2. Send your own Python program
 
-Attach your full `.py` file or paste the code into the chat. Keep the spaces at the start of each line. Python has strong feelings about those.
+Both choices use **your own full program**. Upload your `.py` files or paste all your code. Keep the spaces at the start of each line. Python has strong feelings about those.
+
+A Personalized Project Reference (PPR) only shows selected parts of your program. If you send just those parts or a question, the skill waits for your full code. Already shared it in this chat? You’re all set.
 
 **Practice only.** Remove names and personal details. Leave out live exams, private test questions and your graded Create project.
 
-**Want to try it now?** Copy this program. A score of 6 or higher passes. Take a guess at what it prints.
+If you chose **1**, your first lesson follows your practice PPR. If you chose **2**, send one FRQ when asked. Already sent the question? No need to repeat it.
+
+**Want to follow this guide’s example?** Type **Use the sample program**. The skill only uses this example when you ask for it. A score of 6 or higher passes. Take a guess at what it prints.
 
 ```python
 def count_passes(scores):
@@ -89,8 +93,6 @@ def count_passes(scores):
 marks = [4, 6, 9]
 print(count_passes(marks))
 ```
-
-The skill looks for four pieces of code to build your practice **Personalized Project Reference (PPR)**. If you chose **1**, your first lesson follows the completed PPR. If you chose **2**, send one FRQ when asked.
 
 ## 3. What’s a PPR, and why do I need one?
 
@@ -127,7 +129,7 @@ The list must **manage complexity**. Our loop handles three scores or thirty. Wi
 
 For practice, the skill leaves out comments and docstrings and tells you if it found any. For the official PPR, check your own screen captures against the [four requirements](https://apcentral.collegeboard.org/media/pdf/ap-csp-student-task-directions.pdf#page=6). Keep required credits in your separate program code submission.
 
-If you send the example program by itself, look for this reply.
+If you ask for the sample program on its own, its practice PPR looks like this.
 
 ---
 
@@ -191,7 +193,7 @@ Try leaving out the last line. Python still knows what `count_passes` means, but
 
 Put `print(count_passes(marks))` back and send the program again.
 
-If you shared only part of your code, the skill may ask for the missing lines. If it has enough code for your FRQ, it can still answer that question after the warning.
+This warning is for a full program with a missing requirement. If the part your FRQ asks about is present, the skill can still answer after the warning.
 
 </details>
 
