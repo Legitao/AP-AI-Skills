@@ -8,7 +8,7 @@
 
 ## What’s an AI skill?
 
-It’s a set of instructions your AI app can reuse. Someone already wrote the complicated prompt for you. (One less homework assignment. 😉)
+It’s a set of instructions your AI app can reuse. Someone already wrote the complicated prompt for you. (One less homework assignment.)
 
 **AP CSP FRQ Mastery** helps you practise **free-response questions (FRQs)** for AP Computer Science Principles. You’ll learn to explain your Python code in English and get sample answers you can choose from.
 
@@ -241,7 +241,7 @@ Explain how it would change the result of the call shown.
 
 **Did you guess `2`?** Both 6 and 9 pass. The 6 is about to cause trouble.
 
-The skill gives you three complete sample answers by default. You don’t have to write a draft first. (I’ve seen the emotional damage this causes in class. 😱)
+The skill gives you three complete sample answers by default. You don’t have to write a draft first. (I’ve seen the emotional damage this causes in class.)
 
 The **Template** is the sentence pattern you can memorize. The **Answer** fills in the brackets with details from your code. Here are three ways to answer the same question. Each one changes just one line of the original program.
 
